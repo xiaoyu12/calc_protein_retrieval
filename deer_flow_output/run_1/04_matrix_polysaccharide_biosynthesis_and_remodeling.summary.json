@@ -1,0 +1,42 @@
+{
+  "category": "04_matrix_polysaccharide_biosynthesis_and_remodeling",
+  "count": 1689,
+  "terms": {
+    "protein_name:glycosyltransferase": {
+      "count": 509
+    },
+    "protein_name:sulfotransferase": {
+      "count": 580
+    },
+    "protein_name:\"polysaccharide synthase\"": {
+      "count": 0
+    },
+    "protein_name:\"glycoside hydrolase\"": {
+      "count": 287
+    },
+    "protein_name:\"glycosyl hydrolase\"": {
+      "count": 107
+    },
+    "protein_name:glycosidase": {
+      "count": 7
+    },
+    "protein_name:galactosyltransferase": {
+      "count": 39
+    },
+    "protein_name:xylosyltransferase": {
+      "count": 33
+    },
+    "protein_name:mannosyltransferase": {
+      "count": 94
+    },
+    "protein_name:glucanase": {
+      "count": 27
+    },
+    "protein_name:pectinesterase": {
+      "count": 6
+    },
+    "protein_name:\"carbohydrate sulfotransferase\"": {
+      "count": 8
+    }
+  }
+}

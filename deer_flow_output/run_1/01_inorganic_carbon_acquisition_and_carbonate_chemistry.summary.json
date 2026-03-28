@@ -1,0 +1,36 @@
+{
+  "category": "01_inorganic_carbon_acquisition_and_carbonate_chemistry",
+  "count": 131,
+  "terms": {
+    "protein_name:\"carbonic anhydrase\"": {
+      "count": 81
+    },
+    "gene:CA": {
+      "count": 2
+    },
+    "gene:bCA": {
+      "count": 0
+    },
+    "gene:CAH": {
+      "count": 0
+    },
+    "protein_name:\"bicarbonate transporter\"": {
+      "count": 48
+    },
+    "protein_name:\"anion exchanger\"": {
+      "count": 0
+    },
+    "protein_name:\"solute carrier family 4\"": {
+      "count": 0
+    },
+    "protein_name:\"bicarbonate transporter family protein\"": {
+      "count": 0
+    },
+    "gene:SLC4": {
+      "count": 2
+    },
+    "protein_name:\"borate transporter\"": {
+      "count": 0
+    }
+  }
+}

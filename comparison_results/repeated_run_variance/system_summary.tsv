@@ -1,0 +1,4 @@
+"agent"	"agent_label"	"mean_jaccard"	"median_jaccard"	"micro_jaccard"	"min_jaccard"	"max_jaccard"	"total_run_1"	"total_run_2"	"total_shared"	"total_union"	"variable_total"	"variable_high_medium"	"variable_low_low_medium"	"variable_high_medium_fraction"	"most_stable"	"most_variable"
+"codex"	"Codex + Skills"	"0.982"	"1"	"0.974"	"0.909"	"1"	"2062"	"2118"	"2062"	"2118"	"56"	"56"	"0"	"1"	"C2, C3"	"C5, C1"
+"biomni"	"Biomni"	"0.412"	"0.391"	"0.319"	"0.137"	"0.822"	"18198"	"8752"	"6511"	"20439"	"13928"	"0"	"13928"	"0"	"C1, C4"	"C6, C2"
+"deer_flow"	"DeerFlow 2"	"0.795"	"0.832"	"0.571"	"0.389"	"1"	"9545"	"6255"	"5740"	"10060"	"4320"	"515"	"3805"	"0.119"	"C1, C2"	"C6, C4"

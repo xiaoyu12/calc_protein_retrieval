@@ -1,0 +1,54 @@
+{
+  "category": "02_calcium_delivery_and_proton_pH_homeostasis",
+  "count": 179,
+  "terms": {
+    "protein_name:\"calcium-transporting ATPase\"": {
+      "count": 2
+    },
+    "protein_name:\"calcium ATPase\"": {
+      "count": 0
+    },
+    "protein_name:\"P-type calcium transporter\"": {
+      "count": 0
+    },
+    "protein_name:\"calcium proton exchanger\"": {
+      "count": 0
+    },
+    "protein_name:\"cation exchanger\"": {
+      "count": 0
+    },
+    "gene:CAX": {
+      "count": 0
+    },
+    "protein_name:\"sodium calcium exchanger\"": {
+      "count": 98
+    },
+    "protein_name:\"potassium-dependent sodium calcium exchanger\"": {
+      "count": 0
+    },
+    "gene:SLC24": {
+      "count": 0
+    },
+    "protein_name:\"v-type proton ATPase\"": {
+      "count": 74
+    },
+    "protein_name:\"V-type ATPase\"": {
+      "count": 0
+    },
+    "protein_name:\"vacuolar proton pump\"": {
+      "count": 5
+    },
+    "protein_name:\"proton channel\"": {
+      "count": 0
+    },
+    "gene:Hv1": {
+      "count": 0
+    },
+    "gene:HVCN1": {
+      "count": 1
+    },
+    "protein_name:\"proton-transporting ATPase\"": {
+      "count": 0
+    }
+  }
+}

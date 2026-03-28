@@ -1,0 +1,299 @@
+{
+  "taxa": {
+    "2903": "Emiliania huxleyi",
+    "280463": "Emiliania huxleyi CCMP1516",
+    "38817": "Gephyrocapsa oceanica",
+    "221442": "Coccolithus braarudii",
+    "127549": "Calcidiscus leptoporus",
+    "418940": "Scyphosphaera apsteinii",
+    "35137": "Ochrosphaera neapolitana",
+    "13221": "Chrysotila carterae"
+  },
+  "categories": {
+    "01_inorganic_carbon_acquisition_and_carbonate_chemistry": {
+      "count": 131,
+      "terms": {
+        "protein_name:\"carbonic anhydrase\"": {
+          "count": 81
+        },
+        "gene:CA": {
+          "count": 2
+        },
+        "gene:bCA": {
+          "count": 0
+        },
+        "gene:CAH": {
+          "count": 0
+        },
+        "protein_name:\"bicarbonate transporter\"": {
+          "count": 48
+        },
+        "protein_name:\"anion exchanger\"": {
+          "count": 0
+        },
+        "protein_name:\"solute carrier family 4\"": {
+          "count": 0
+        },
+        "protein_name:\"bicarbonate transporter family protein\"": {
+          "count": 0
+        },
+        "gene:SLC4": {
+          "count": 2
+        },
+        "protein_name:\"borate transporter\"": {
+          "count": 0
+        }
+      }
+    },
+    "02_calcium_delivery_and_proton_pH_homeostasis": {
+      "count": 179,
+      "terms": {
+        "protein_name:\"calcium-transporting ATPase\"": {
+          "count": 2
+        },
+        "protein_name:\"calcium ATPase\"": {
+          "count": 0
+        },
+        "protein_name:\"P-type calcium transporter\"": {
+          "count": 0
+        },
+        "protein_name:\"calcium proton exchanger\"": {
+          "count": 0
+        },
+        "protein_name:\"cation exchanger\"": {
+          "count": 0
+        },
+        "gene:CAX": {
+          "count": 0
+        },
+        "protein_name:\"sodium calcium exchanger\"": {
+          "count": 98
+        },
+        "protein_name:\"potassium-dependent sodium calcium exchanger\"": {
+          "count": 0
+        },
+        "gene:SLC24": {
+          "count": 0
+        },
+        "protein_name:\"v-type proton ATPase\"": {
+          "count": 74
+        },
+        "protein_name:\"V-type ATPase\"": {
+          "count": 0
+        },
+        "protein_name:\"vacuolar proton pump\"": {
+          "count": 5
+        },
+        "protein_name:\"proton channel\"": {
+          "count": 0
+        },
+        "gene:Hv1": {
+          "count": 0
+        },
+        "gene:HVCN1": {
+          "count": 1
+        },
+        "protein_name:\"proton-transporting ATPase\"": {
+          "count": 0
+        }
+      }
+    },
+    "03_organic_matrix_crystal_templating_adhesion": {
+      "count": 461,
+      "terms": {
+        "protein_name:glycoprotein": {
+          "count": 58
+        },
+        "gene:GPA": {
+          "count": 3
+        },
+        "protein_name:\"acidic protein\"": {
+          "count": 0
+        },
+        "protein_name:\"coccolith-associated\"": {
+          "count": 0
+        },
+        "protein_name:lectin": {
+          "count": 146
+        },
+        "protein_name:\"Sel1 repeat\"": {
+          "count": 28
+        },
+        "protein_name:\"MAM domain\"": {
+          "count": 78
+        },
+        "protein_name:fibronectin": {
+          "count": 139
+        },
+        "keyword:\"Cell adhesion\"": {
+          "count": 9
+        }
+      }
+    },
+    "04_matrix_polysaccharide_biosynthesis_and_remodeling": {
+      "count": 1689,
+      "terms": {
+        "protein_name:glycosyltransferase": {
+          "count": 509
+        },
+        "protein_name:sulfotransferase": {
+          "count": 580
+        },
+        "protein_name:\"polysaccharide synthase\"": {
+          "count": 0
+        },
+        "protein_name:\"glycoside hydrolase\"": {
+          "count": 287
+        },
+        "protein_name:\"glycosyl hydrolase\"": {
+          "count": 107
+        },
+        "protein_name:glycosidase": {
+          "count": 7
+        },
+        "protein_name:galactosyltransferase": {
+          "count": 39
+        },
+        "protein_name:xylosyltransferase": {
+          "count": 33
+        },
+        "protein_name:mannosyltransferase": {
+          "count": 94
+        },
+        "protein_name:glucanase": {
+          "count": 27
+        },
+        "protein_name:pectinesterase": {
+          "count": 6
+        },
+        "protein_name:\"carbohydrate sulfotransferase\"": {
+          "count": 8
+        }
+      }
+    },
+    "05_coccolith_vesicle_biogenesis_trafficking_and_membrane_remodeling": {
+      "count": 1636,
+      "terms": {
+        "protein_name:SNARE": {
+          "count": 138
+        },
+        "protein_name:synaptobrevin": {
+          "count": 0
+        },
+        "protein_name:syntaxin": {
+          "count": 16
+        },
+        "protein_name:Rab": {
+          "count": 172
+        },
+        "protein_name:\"ADP-ribosylation factor\"": {
+          "count": 53
+        },
+        "protein_name:ARF": {
+          "count": 74
+        },
+        "protein_name:\"AP-2 complex\"": {
+          "count": 4
+        },
+        "protein_name:clathrin": {
+          "count": 57
+        },
+        "protein_name:coatomer": {
+          "count": 67
+        },
+        "protein_name:exocyst": {
+          "count": 0
+        },
+        "protein_name:myosin": {
+          "count": 252
+        },
+        "protein_name:actin": {
+          "count": 133
+        },
+        "protein_name:kinesin": {
+          "count": 390
+        },
+        "protein_name:dynein": {
+          "count": 232
+        },
+        "protein_name:\"sorting nexin\"": {
+          "count": 6
+        },
+        "protein_name:endophilin": {
+          "count": 0
+        },
+        "protein_name:dynamin": {
+          "count": 58
+        }
+      }
+    },
+    "06_signaling_and_gene_control_regulators": {
+      "count": 5449,
+      "terms": {
+        "protein_name:kinase": {
+          "count": 3682
+        },
+        "protein_name:\"protein kinase\"": {
+          "count": 2481
+        },
+        "protein_name:\"serine threonine-protein kinase\"": {
+          "count": 443
+        },
+        "protein_name:\"receptor-like kinase\"": {
+          "count": 0
+        },
+        "protein_name:calmodulin": {
+          "count": 143
+        },
+        "protein_name:\"calcium sensor\"": {
+          "count": 0
+        },
+        "protein_name:\"14-3-3\"": {
+          "count": 25
+        },
+        "protein_name:\"phospholipase C\"": {
+          "count": 124
+        },
+        "protein_name:\"SAM domain\"": {
+          "count": 162
+        },
+        "protein_name:\"transcription factor\"": {
+          "count": 75
+        },
+        "protein_name:\"EF-hand\"": {
+          "count": 1238
+        }
+      }
+    },
+    "07_additional_ion_transport_and_mineral_homeostasis": {
+      "count": 1240,
+      "terms": {
+        "protein_name:\"magnesium transporter\"": {
+          "count": 112
+        },
+        "protein_name:\"phosphate transporter\"": {
+          "count": 428
+        },
+        "protein_name:\"sulfate transporter\"": {
+          "count": 2
+        },
+        "protein_name:\"ABC transporter\"": {
+          "count": 669
+        },
+        "protein_name:\"cation transport\"": {
+          "count": 0
+        },
+        "protein_name:\"metal transporter\"": {
+          "count": 2
+        },
+        "protein_name:\"zinc transporter\"": {
+          "count": 22
+        },
+        "protein_name:\"copper transporter\"": {
+          "count": 5
+        }
+      }
+    }
+  },
+  "combined_unique_accessions": 10776
+}

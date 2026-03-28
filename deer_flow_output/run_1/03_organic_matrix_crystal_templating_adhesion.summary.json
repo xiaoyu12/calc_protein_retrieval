@@ -1,0 +1,33 @@
+{
+  "category": "03_organic_matrix_crystal_templating_adhesion",
+  "count": 461,
+  "terms": {
+    "protein_name:glycoprotein": {
+      "count": 58
+    },
+    "gene:GPA": {
+      "count": 3
+    },
+    "protein_name:\"acidic protein\"": {
+      "count": 0
+    },
+    "protein_name:\"coccolith-associated\"": {
+      "count": 0
+    },
+    "protein_name:lectin": {
+      "count": 146
+    },
+    "protein_name:\"Sel1 repeat\"": {
+      "count": 28
+    },
+    "protein_name:\"MAM domain\"": {
+      "count": 78
+    },
+    "protein_name:fibronectin": {
+      "count": 139
+    },
+    "keyword:\"Cell adhesion\"": {
+      "count": 9
+    }
+  }
+}

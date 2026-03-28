@@ -1,0 +1,30 @@
+{
+  "category": "07_additional_ion_transport_and_mineral_homeostasis",
+  "count": 1240,
+  "terms": {
+    "protein_name:\"magnesium transporter\"": {
+      "count": 112
+    },
+    "protein_name:\"phosphate transporter\"": {
+      "count": 428
+    },
+    "protein_name:\"sulfate transporter\"": {
+      "count": 2
+    },
+    "protein_name:\"ABC transporter\"": {
+      "count": 669
+    },
+    "protein_name:\"cation transport\"": {
+      "count": 0
+    },
+    "protein_name:\"metal transporter\"": {
+      "count": 2
+    },
+    "protein_name:\"zinc transporter\"": {
+      "count": 22
+    },
+    "protein_name:\"copper transporter\"": {
+      "count": 5
+    }
+  }
+}

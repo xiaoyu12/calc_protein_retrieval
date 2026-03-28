@@ -1,0 +1,263 @@
+{
+  "retrieval_date": "2026-03-27",
+  "source": "UniProt REST API",
+  "endpoint": "https://rest.uniprot.org/uniprotkb/stream",
+  "taxonomic_scope": [
+    {
+      "taxon_id": 2903,
+      "name": "Emiliania huxleyi"
+    },
+    {
+      "taxon_id": 280463,
+      "name": "Emiliania huxleyi strain CCMP1516"
+    },
+    {
+      "taxon_id": 38817,
+      "name": "Gephyrocapsa oceanica"
+    },
+    {
+      "taxon_id": 221442,
+      "name": "Coccolithus braarudii"
+    },
+    {
+      "taxon_id": 127549,
+      "name": "Calcidiscus leptoporus"
+    },
+    {
+      "taxon_id": 418940,
+      "name": "Scyphosphaera apsteinii"
+    },
+    {
+      "taxon_id": 35137,
+      "name": "Ochrosphaera neapolitana"
+    },
+    {
+      "taxon_id": 13221,
+      "name": "Chrysotila carterae"
+    }
+  ],
+  "category_counts": {
+    "01_inorganic_carbon_acquisition_and_carbonate_chemistry": {
+      "title": "Inorganic-carbon acquisition and carbonate chemistry",
+      "entries": 131,
+      "species_counts": {
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 54,
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 33,
+        "Emiliania huxleyi (strain CCMP1516)": 31,
+        "Coccolithus braarudii": 9,
+        "Calcidiscus leptoporus": 4
+      },
+      "fasta_file": "01_inorganic_carbon_acquisition_and_carbonate_chemistry.fasta",
+      "tsv_file": "01_inorganic_carbon_acquisition_and_carbonate_chemistry.tsv",
+      "query_terms": [
+        "protein_name:\"carbonic anhydrase\"",
+        "protein_name:\"bicarbonate transporter\"",
+        "protein_name:\"anion exchanger\"",
+        "protein_name:\"sodium bicarbonate cotransporter\"",
+        "protein_name:\"chloride bicarbonate exchanger\"",
+        "protein_name:\"solute carrier family 4\"",
+        "protein_name:\"solute carrier family 26\"",
+        "gene:slc4",
+        "gene:slc26"
+      ]
+    },
+    "02_calcium_delivery_and_proton_pH_homeostasis": {
+      "title": "Calcium delivery and proton or pH homeostasis",
+      "entries": 177,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 58,
+        "Emiliania huxleyi (strain CCMP1516)": 47,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 27,
+        "Coccolithus braarudii": 24,
+        "Calcidiscus leptoporus": 21
+      },
+      "fasta_file": "02_calcium_delivery_and_proton_pH_homeostasis.fasta",
+      "tsv_file": "02_calcium_delivery_and_proton_pH_homeostasis.tsv",
+      "query_terms": [
+        "protein_name:\"calcium-transporting ATPase\"",
+        "protein_name:\"calcium ATPase\"",
+        "protein_name:\"cation exchanger\"",
+        "protein_name:\"sodium calcium exchanger\"",
+        "protein_name:\"sodium potassium calcium exchanger\"",
+        "protein_name:\"solute carrier family 24\"",
+        "protein_name:\"vacuolar ATPase\"",
+        "protein_name:\"V-type proton ATPase\"",
+        "protein_name:\"proton ATPase\"",
+        "protein_name:\"proton channel\"",
+        "protein_name:\"voltage-gated proton channel\"",
+        "gene:cax",
+        "gene:slc24",
+        "gene:hvcn",
+        "gene:hv1",
+        "gene:ncx",
+        "gene:nckx"
+      ]
+    },
+    "03_organic_matrix_crystal_templating_and_adhesion": {
+      "title": "Organic matrix, crystal templating, and adhesion proteins",
+      "entries": 398,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 170,
+        "Emiliania huxleyi (strain CCMP1516)": 119,
+        "Calcidiscus leptoporus": 51,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 40,
+        "Coccolithus braarudii": 18
+      },
+      "fasta_file": "03_organic_matrix_crystal_templating_and_adhesion.fasta",
+      "tsv_file": "03_organic_matrix_crystal_templating_and_adhesion.tsv",
+      "query_terms": [
+        "protein_name:\"acidic protein\"",
+        "protein_name:\"matrix protein\"",
+        "protein_name:lectin",
+        "protein_name:fibronectin",
+        "protein_name:\"MAM domain\"",
+        "protein_name:SEL1",
+        "protein_name:adhesion",
+        "protein_name:\"low complexity\"",
+        "gene:gpa"
+      ]
+    },
+    "04_matrix_polysaccharide_biosynthesis_and_remodeling": {
+      "title": "Matrix-polysaccharide biosynthesis and remodeling",
+      "entries": 1676,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 692,
+        "Emiliania huxleyi (strain CCMP1516)": 441,
+        "Calcidiscus leptoporus": 208,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 193,
+        "Coccolithus braarudii": 142
+      },
+      "fasta_file": "04_matrix_polysaccharide_biosynthesis_and_remodeling.fasta",
+      "tsv_file": "04_matrix_polysaccharide_biosynthesis_and_remodeling.tsv",
+      "query_terms": [
+        "protein_name:glycosyltransferase",
+        "protein_name:sulfotransferase",
+        "protein_name:\"polysaccharide synthase\"",
+        "protein_name:\"glycoside hydrolase\"",
+        "protein_name:glycosidase",
+        "protein_name:mannosidase",
+        "protein_name:galactosyltransferase",
+        "protein_name:fucosyltransferase",
+        "protein_name:xylosyltransferase",
+        "protein_name:glucuronosyltransferase",
+        "protein_name:glucosyltransferase",
+        "protein_name:\"carbohydrate esterase\"",
+        "protein_name:\"polysaccharide deacetylase\""
+      ]
+    },
+    "05_coccolith_vesicle_biogenesis_trafficking_and_membrane_remodeling": {
+      "title": "Coccolith-vesicle biogenesis, trafficking, and membrane remodeling",
+      "entries": 1413,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 522,
+        "Emiliania huxleyi (strain CCMP1516)": 313,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 282,
+        "Coccolithus braarudii": 155,
+        "Calcidiscus leptoporus": 138,
+        "Gephyrocapsa oceanica": 3
+      },
+      "fasta_file": "05_coccolith_vesicle_biogenesis_trafficking_and_membrane_remodeling.fasta",
+      "tsv_file": "05_coccolith_vesicle_biogenesis_trafficking_and_membrane_remodeling.tsv",
+      "query_terms": [
+        "protein_name:SNARE",
+        "protein_name:syntaxin",
+        "protein_name:synaptobrevin",
+        "protein_name:\"vesicle-associated membrane\"",
+        "protein_name:Rab",
+        "protein_name:adaptin",
+        "protein_name:clathrin",
+        "protein_name:coatomer",
+        "protein_name:COPI",
+        "protein_name:COPII",
+        "protein_name:exocyst",
+        "protein_name:dynamin",
+        "protein_name:myosin",
+        "protein_name:kinesin",
+        "protein_name:dynein",
+        "protein_name:\"sorting nexin\""
+      ]
+    },
+    "06_signaling_and_gene_control_regulators": {
+      "title": "Signaling and gene-control regulators",
+      "entries": 2460,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 942,
+        "Emiliania huxleyi (strain CCMP1516)": 596,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 423,
+        "Calcidiscus leptoporus": 263,
+        "Coccolithus braarudii": 236
+      },
+      "fasta_file": "06_signaling_and_gene_control_regulators.fasta",
+      "tsv_file": "06_signaling_and_gene_control_regulators.tsv",
+      "query_terms": [
+        "protein_name:calmodulin",
+        "protein_name:\"calcium-binding protein\"",
+        "protein_name:\"calcium-dependent protein kinase\"",
+        "protein_name:\"serine threonine-protein kinase\"",
+        "protein_name:\"receptor-like kinase\"",
+        "protein_name:\"phosphoinositide phospholipase C\"",
+        "protein_name:\"phospholipase C\"",
+        "protein_name:\"14-3-3\"",
+        "protein_name:\"SAM domain\"",
+        "protein_name:\"transcription factor\"",
+        "protein_name:\"EF-hand\"",
+        "protein_name:calcineurin"
+      ]
+    },
+    "07_additional_ion_transport_related_functions": {
+      "title": "Additional ion transport-related functions",
+      "entries": 1391,
+      "species_counts": {
+        "Emiliania huxleyi (Coccolithophore) (Pontosphaera huxleyi)": 619,
+        "Emiliania huxleyi (strain CCMP1516)": 357,
+        "Chrysotila carterae (Marine alga) (Syracosphaera carterae)": 163,
+        "Coccolithus braarudii": 126,
+        "Calcidiscus leptoporus": 126
+      },
+      "fasta_file": "07_additional_ion_transport_related_functions.fasta",
+      "tsv_file": "07_additional_ion_transport_related_functions.tsv",
+      "query_terms": [
+        "protein_name:\"sodium hydrogen exchanger\"",
+        "protein_name:\"Na+/H+ exchanger\"",
+        "protein_name:\"sodium proton exchanger\"",
+        "protein_name:\"sodium transporter\"",
+        "protein_name:\"chloride channel\"",
+        "protein_name:\"chloride transporter\"",
+        "protein_name:\"chloride channel protein\"",
+        "protein_name:\"potassium channel\"",
+        "protein_name:\"potassium transporter\"",
+        "protein_name:\"magnesium transporter\"",
+        "protein_name:\"sulfate transporter\"",
+        "protein_name:\"phosphate transporter\"",
+        "protein_name:\"metal ion transporter\"",
+        "protein_name:\"zinc transporter\"",
+        "protein_name:\"iron transporter\"",
+        "protein_name:\"copper transporter\"",
+        "protein_name:\"manganese transporter\"",
+        "protein_name:\"cation diffusion facilitator\"",
+        "protein_name:\"ABC transporter\"",
+        "gene:nhx",
+        "gene:nhe",
+        "gene:clc",
+        "gene:kch",
+        "gene:ktr",
+        "gene:mgt",
+        "gene:corA",
+        "gene:sultr",
+        "gene:pht",
+        "gene:zip",
+        "gene:znt",
+        "gene:ctr",
+        "gene:ftr"
+      ]
+    }
+  },
+  "notes": [
+    "Retrieval is query based and deliberately broad within literature-motivated families to favor exhaustiveness.",
+    "Only proteins assigned to the specified 7-species coccolithophore scope were downloaded.",
+    "Separate FASTA files are category specific; the same accession can appear in multiple categories if it matches multiple retrieval bins."
+  ],
+  "combined_unique_accessions": 7643,
+  "combined_deduplicated_tsv": "combined_deduplicated_all_categories.tsv",
+  "combined_deduplicated_fasta": "combined_deduplicated_all_categories.fasta"
+}

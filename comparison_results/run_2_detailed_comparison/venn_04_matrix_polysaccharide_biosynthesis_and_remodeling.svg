@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
+  <rect width="100%" height="100%" fill="white" />
+  <text x="450" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Matrix-polysaccharide biosynthesis and remodeling</text>
+  <text x="250" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="18">Codex (290)</text>
+  <text x="650" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="18">deer_flow (1676)</text>
+  <text x="450" y="628" text-anchor="middle" font-family="Arial, sans-serif" font-size="18">Biomni (2901)</text>
+
+  <circle cx="320" cy="285" r="180" fill="#5B8FF9" fill-opacity="0.35" stroke="#3A66D6" stroke-width="3" />
+  <circle cx="580" cy="285" r="180" fill="#5AD8A6" fill-opacity="0.35" stroke="#2A9D6F" stroke-width="3" />
+  <circle cx="450" cy="435" r="180" fill="#F6BD16" fill-opacity="0.35" stroke="#C89200" stroke-width="3" />
+
+  <text x="228" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">5</text>
+  <text x="672" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">294</text>
+  <text x="450" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">1636</text>
+  <text x="450" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">133</text>
+  <text x="350" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">16</text>
+  <text x="550" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold">1113</text>
+  <text x="450" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold">136</text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "category": "06_signaling_and_gene_control_regulators",
+  "count": 5449,
+  "terms": {
+    "protein_name:kinase": {
+      "count": 3682
+    },
+    "protein_name:\"protein kinase\"": {
+      "count": 2481
+    },
+    "protein_name:\"serine threonine-protein kinase\"": {
+      "count": 443
+    },
+    "protein_name:\"receptor-like kinase\"": {
+      "count": 0
+    },
+    "protein_name:calmodulin": {
+      "count": 143
+    },
+    "protein_name:\"calcium sensor\"": {
+      "count": 0
+    },
+    "protein_name:\"14-3-3\"": {
+      "count": 25
+    },
+    "protein_name:\"phospholipase C\"": {
+      "count": 124
+    },
+    "protein_name:\"SAM domain\"": {
+      "count": 162
+    },
+    "protein_name:\"transcription factor\"": {
+      "count": 75
+    },
+    "protein_name:\"EF-hand\"": {
+      "count": 1238
+    }
+  }
+}

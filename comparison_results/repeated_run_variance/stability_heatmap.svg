@@ -1,0 +1,60 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='900' height='412' viewBox='0 0 900 412'>
+  <rect width='100%' height='100%' fill='white'/>
+  <text x='450' y='36' text-anchor='middle' font-family='Arial, sans-serif' font-size='24' font-weight='bold'>Within-system run-to-run stability (Jaccard)</text>
+  <text x='450' y='62' text-anchor='middle' font-family='Arial, sans-serif' font-size='14'>Rows are agents; columns are the six shared benchmark categories compared between run_1 and run_2.</text>
+  <text x='235' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C1</text>
+  <text x='345' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C2</text>
+  <text x='455' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C3</text>
+  <text x='565' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C4</text>
+  <text x='675' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C5</text>
+  <text x='785' y='95' text-anchor='middle' font-family='Arial, sans-serif' font-size='14' font-weight='bold'>C6</text>
+  <text x='165' y='148' text-anchor='end' font-family='Arial, sans-serif' font-size='14'>Codex + Skills</text>
+  <rect x='180' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='235' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.99</text>
+  <rect x='290' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='345' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>1.00</text>
+  <rect x='400' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='455' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>1.00</text>
+  <rect x='510' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='565' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>1.00</text>
+  <rect x='620' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='675' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.91</text>
+  <rect x='730' y='110' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='785' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>1.00</text>
+  <text x='165' y='212' text-anchor='end' font-family='Arial, sans-serif' font-size='14'>DeerFlow 2</text>
+  <rect x='180' y='174' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='235' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>1.00</text>
+  <rect x='290' y='174' width='110' height='64' fill='#3b7ddd' stroke='white' stroke-width='2'/>
+  <text x='345' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.96</text>
+  <rect x='400' y='174' width='110' height='64' fill='#6fa8dc' stroke='white' stroke-width='2'/>
+  <text x='455' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.85</text>
+  <rect x='510' y='174' width='110' height='64' fill='#6fa8dc' stroke='white' stroke-width='2'/>
+  <text x='565' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.76</text>
+  <rect x='620' y='174' width='110' height='64' fill='#6fa8dc' stroke='white' stroke-width='2'/>
+  <text x='675' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.82</text>
+  <rect x='730' y='174' width='110' height='64' fill='#e06666' stroke='white' stroke-width='2'/>
+  <text x='785' y='212' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.39</text>
+  <text x='165' y='276' text-anchor='end' font-family='Arial, sans-serif' font-size='14'>Biomni</text>
+  <rect x='180' y='238' width='110' height='64' fill='#6fa8dc' stroke='white' stroke-width='2'/>
+  <text x='235' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='white'>0.82</text>
+  <rect x='290' y='238' width='110' height='64' fill='#e06666' stroke='white' stroke-width='2'/>
+  <text x='345' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.17</text>
+  <rect x='400' y='238' width='110' height='64' fill='#f6b26b' stroke='white' stroke-width='2'/>
+  <text x='455' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.40</text>
+  <rect x='510' y='238' width='110' height='64' fill='#a4c2f4' stroke='white' stroke-width='2'/>
+  <text x='565' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.57</text>
+  <rect x='620' y='238' width='110' height='64' fill='#e06666' stroke='white' stroke-width='2'/>
+  <text x='675' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.38</text>
+  <rect x='730' y='238' width='110' height='64' fill='#e06666' stroke='white' stroke-width='2'/>
+  <text x='785' y='276' text-anchor='middle' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='black'>0.14</text>
+  <rect x='180' y='332' width='26' height='18' fill='#3b7ddd' stroke='#444' stroke-width='0.5'/>
+  <text x='214' y='346' font-family='Arial, sans-serif' font-size='12'>>= 0.85</text>
+  <rect x='290' y='332' width='26' height='18' fill='#6fa8dc' stroke='#444' stroke-width='0.5'/>
+  <text x='324' y='346' font-family='Arial, sans-serif' font-size='12'>0.70-0.84</text>
+  <rect x='400' y='332' width='26' height='18' fill='#a4c2f4' stroke='#444' stroke-width='0.5'/>
+  <text x='434' y='346' font-family='Arial, sans-serif' font-size='12'>0.55-0.69</text>
+  <rect x='510' y='332' width='26' height='18' fill='#f6b26b' stroke='#444' stroke-width='0.5'/>
+  <text x='544' y='346' font-family='Arial, sans-serif' font-size='12'>0.40-0.54</text>
+  <rect x='620' y='332' width='26' height='18' fill='#e06666' stroke='#444' stroke-width='0.5'/>
+  <text x='654' y='346' font-family='Arial, sans-serif' font-size='12'>< 0.40</text>
+</svg>

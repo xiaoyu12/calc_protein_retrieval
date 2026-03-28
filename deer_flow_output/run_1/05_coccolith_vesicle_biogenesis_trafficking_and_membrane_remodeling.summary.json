@@ -1,0 +1,57 @@
+{
+  "category": "05_coccolith_vesicle_biogenesis_trafficking_and_membrane_remodeling",
+  "count": 1636,
+  "terms": {
+    "protein_name:SNARE": {
+      "count": 138
+    },
+    "protein_name:synaptobrevin": {
+      "count": 0
+    },
+    "protein_name:syntaxin": {
+      "count": 16
+    },
+    "protein_name:Rab": {
+      "count": 172
+    },
+    "protein_name:\"ADP-ribosylation factor\"": {
+      "count": 53
+    },
+    "protein_name:ARF": {
+      "count": 74
+    },
+    "protein_name:\"AP-2 complex\"": {
+      "count": 4
+    },
+    "protein_name:clathrin": {
+      "count": 57
+    },
+    "protein_name:coatomer": {
+      "count": 67
+    },
+    "protein_name:exocyst": {
+      "count": 0
+    },
+    "protein_name:myosin": {
+      "count": 252
+    },
+    "protein_name:actin": {
+      "count": 133
+    },
+    "protein_name:kinesin": {
+      "count": 390
+    },
+    "protein_name:dynein": {
+      "count": 232
+    },
+    "protein_name:\"sorting nexin\"": {
+      "count": 6
+    },
+    "protein_name:endophilin": {
+      "count": 0
+    },
+    "protein_name:dynamin": {
+      "count": 58
+    }
+  }
+}

@@ -1,0 +1,132 @@
+accession	id	protein_name	gene_names	organism_name	organism_id	length	annotation_score	go_process	pfam	interpro	cc_function
+A0A0D3HZI4	A0A0D3HZI4_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	898	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3I7M4	A0A0D3I7M4_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	585	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3IJD0	A0A0D3IJD0_EMIH1	Gamma carbonic anhydrase family protein		Emiliania huxleyi (strain CCMP1516)	280463	164	1.0		PF00132	IPR001451; IPR011004; IPR047324; IPR050484	
+A0A0D3IKF1	A0A0D3IKF1_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	779	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3IKJ5	A0A0D3IKJ5_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	377	1.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR002048; IPR011992; IPR018247; IPR023561; IPR036398; IPR041891	
+A0A0D3IRJ1	A0A0D3IRJ1_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	320	1.0				
+A0A0D3ISD7	A0A0D3ISD7_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	593	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3ITG1	A0A0D3ITG1_EMIH1	Gamma carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	235	1.0			IPR011004; IPR047324; IPR050484	
+A0A0D3J1T3	A0A0D3J1T3_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	173	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3J1T4	A0A0D3J1T4_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	435	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3J4N3	A0A0D3J4N3_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	163	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3J4N4	A0A0D3J4N4_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	434	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3J594	A0A0D3J594_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	585	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3JCM2	A0A0D3JCM2_EMIH1	Gamma carbonic anhydrase family protein		Emiliania huxleyi (strain CCMP1516)	280463	170	1.0		PF00132	IPR001451; IPR011004; IPR047324; IPR050484	
+A0A0D3JDF3	A0A0D3JDF3_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	635	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955; PF18484	IPR003020; IPR011531; IPR040931	
+A0A0D3JIT5	A0A0D3JIT5_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	432	1.0		PF00484	IPR001765; IPR036874	
+A0A0D3JJD8	A0A0D3JJD8_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	476	1.0		PF00484	IPR001765; IPR036874	
+A0A0D3JY69	A0A0D3JY69_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	619	2.0	P:bicarbonate transport; P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3K1F2	A0A0D3K1F2_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	182	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A0D3K1Z2	A0A0D3K1Z2_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	79	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3K265	A0A0D3K265_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	258	1.0				
+A0A0D3K294	A0A0D3K294_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	164	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398	Reversible hydration of carbon dioxide
+A0A0D3K9Y3	A0A0D3K9Y3_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	254	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A0D3KEA1	A0A0D3KEA1_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	275	1.0				
+A0A0D3KHV6	A0A0D3KHV6_EMIH1	Carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	203	1.0		PF00132	IPR001451; IPR011004; IPR047324; IPR050484	
+A0A0D3KJ64	A0A0D3KJ64_EMIH1	Alpha-carbonic anhydrase domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	381	1.0		PF10563	IPR018883	
+A0A0D3KJP5	A0A0D3KJP5_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	593	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3KPA8	A0A0D3KPA8_EMIH1	Gamma carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	159	1.0			IPR050484	
+A0A0D3KPG7	A0A0D3KPG7_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	465	2.0		PF01594	IPR002549	
+A0A0D3KV10	A0A0D3KV10_EMIH1	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi (strain CCMP1516)	280463	610	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A0D3KV70	A0A0D3KV70_EMIH1	carbonic anhydrase		Emiliania huxleyi (strain CCMP1516)	280463	301	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A6S9YH44	A0A6S9YH44_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	299	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A6S9YPG4	A0A6S9YPG4_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	315	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A6T0CMM2	A0A6T0CMM2_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	201	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A6V2UQY8	A0A6V2UQY8_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	681	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0IJN3	A0A7S0IJN3_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Calcidiscus leptoporus	127549	262	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0IR39	A0A7S0IR39_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Calcidiscus leptoporus	127549	149	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0L049	A0A7S0L049_9EUKA	Carbonic anhydrase		Coccolithus braarudii	221442	247	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S0L0C1	A0A7S0L0C1_9EUKA	Carbonic anhydrase		Coccolithus braarudii	221442	131	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S0L5W5	A0A7S0L5W5_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Coccolithus braarudii	221442	227	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0LIG7	A0A7S0LIG7_9EUKA	Gamma carbonic anhydrase family protein		Coccolithus braarudii	221442	197	1.0		PF00132	IPR001451; IPR011004; IPR047324; IPR050484	
+A0A7S0LNQ1	A0A7S0LNQ1_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Coccolithus braarudii	221442	318	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0NMB4	A0A7S0NMB4_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Calcidiscus leptoporus	127549	579	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0NRS7	A0A7S0NRS7_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Calcidiscus leptoporus	127549	534	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0PUI8	A0A7S0PUI8_9EUKA	Carbonic anhydrase		Coccolithus braarudii	221442	224	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S0PVF1	A0A7S0PVF1_9EUKA	Carbonic anhydrase		Coccolithus braarudii	221442	118	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S0PZ07	A0A7S0PZ07_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Coccolithus braarudii	221442	688	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S0Q7P6	A0A7S0Q7P6_9EUKA	Bicarbonate transporter-like transmembrane domain-containing protein		Coccolithus braarudii	221442	122	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3RUP3	A0A7S3RUP3_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	284	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3SVX1	A0A7S3SVX1_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	296	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S3SWP5	A0A7S3SWP5_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	171	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S3VWC3	A0A7S3VWC3_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	234	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3WJK9	A0A7S3WJK9_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	102	1.0	P:monoatomic anion transport	PF00955	IPR011531	
+A0A7S3WUJ2	A0A7S3WUJ2_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	625	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3WVQ6	A0A7S3WVQ6_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	649	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3X0N8	A0A7S3X0N8_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	671	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S3X359	A0A7S3X359_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	371	1.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR002048; IPR011992; IPR018247; IPR023561; IPR036398; IPR041891	
+A0A7S3X8I0	A0A7S3X8I0_EMIHU	carbonic anhydrase		Emiliania huxleyi	2903	273	1.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A7S4AXV5	A0A7S4AXV5_CHRCT	Bicarbonate transporter-like transmembrane domain-containing protein		Chrysotila carterae	13221	405	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S4B2I9	A0A7S4B2I9_CHRCT	Bicarbonate transporter-like transmembrane domain-containing protein		Chrysotila carterae	13221	728	2.0	P:bicarbonate transport; P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S4B7R7	A0A7S4B7R7_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	353	2.0		PF00484	IPR001765; IPR036874	
+A0A7S4BA83	A0A7S4BA83_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	175	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4BAF8	A0A7S4BAF8_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	162	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4BMZ1	A0A7S4BMZ1_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	372	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BMZ7	A0A7S4BMZ7_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	245	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BN00	A0A7S4BN00_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	372	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A7S4BN06	A0A7S4BN06_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	370	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BN41	A0A7S4BN41_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	232	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4BRR8	A0A7S4BRR8_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	375	2.0		PF00484	IPR001765; IPR036874	
+A0A7S4BTR6	A0A7S4BTR6_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	382	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4BZ29	A0A7S4BZ29_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	143	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398	Reversible hydration of carbon dioxide
+A0A7S4BZ33	A0A7S4BZ33_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	292	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZ40	A0A7S4BZ40_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	250	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZ42	A0A7S4BZ42_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	221	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZ45	A0A7S4BZ45_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	224	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZ46	A0A7S4BZ46_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	582	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZ76	A0A7S4BZ76_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	409	1.0		PF00484	IPR001765; IPR036874	
+A0A7S4BZ77	A0A7S4BZ77_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	402	2.0		PF00484	IPR001765; IPR036874	
+A0A7S4BZ78	A0A7S4BZ78_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	676	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4BZ79	A0A7S4BZ79_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	384	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4BZ80	A0A7S4BZ80_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	120	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4BZ90	A0A7S4BZ90_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	676	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4BZ91	A0A7S4BZ91_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	355	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4BZ93	A0A7S4BZ93_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	119	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4BZE5	A0A7S4BZE5_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	258	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4BZI4	A0A7S4BZI4_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	172	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4BZN2	A0A7S4BZN2_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	304	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4BZS3	A0A7S4BZS3_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	201	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4C2Q2	A0A7S4C2Q2_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	262	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4C2X5	A0A7S4C2X5_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	138	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4C5K8	A0A7S4C5K8_CHRCT	Bicarbonate transporter-like transmembrane domain-containing protein		Chrysotila carterae	13221	204	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S4C5S4	A0A7S4C5S4_CHRCT	Bicarbonate transporter-like transmembrane domain-containing protein		Chrysotila carterae	13221	191	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+A0A7S4EV64	A0A7S4EV64_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	172	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398	Reversible hydration of carbon dioxide
+A0A7S4EXC8	A0A7S4EXC8_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	176	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4F3G1	A0A7S4F3G1_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	216	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4F3P4	A0A7S4F3P4_CHRCT	Alpha-carbonic anhydrase domain-containing protein		Chrysotila carterae	13221	154	1.0			IPR036398	
+A0A7S4F410	A0A7S4F410_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	182	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4F448	A0A7S4F448_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	450	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
+A0A7S4F4A6	A0A7S4F4A6_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	254	2.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4F719	A0A7S4F719_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	174	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4F8S2	A0A7S4F8S2_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	589	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4F8U1	A0A7S4F8U1_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	459	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4F8U7	A0A7S4F8U7_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	325	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4F988	A0A7S4F988_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	313	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4F9B0	A0A7S4F9B0_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	482	2.0	P:carbon utilization	PF00484	IPR001765; IPR015892; IPR036874	
+A0A7S4F9T5	A0A7S4F9T5_CHRCT	carbonic anhydrase		Chrysotila carterae	13221	159	1.0		PF00194	IPR001148; IPR023561; IPR036398	
+A0A7S4F9V7	A0A7S4F9V7_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	145	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+A0A7S4F9X0	A0A7S4F9X0_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	309	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+A0A7S4F9Y7	A0A7S4F9Y7_CHRCT	Carbonic anhydrase		Chrysotila carterae	13221	105	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+Q0ZB86	Q0ZB86_EMIHU	Delta-carbonic anhydrase		Emiliania huxleyi	2903	702	1.0		PF10563; PF18484	IPR018883; IPR040931	
+R1BWN0	R1BWN0_EMIHU	HCO3 transporter	SLC4-2	Emiliania huxleyi	2903	593	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1C4J6	R1C4J6_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	173	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1C772	R1C772_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	163	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1CFN9	R1CFN9_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	635	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955; PF18484	IPR003020; IPR011531; IPR040931	
+R1D3H9	R1D3H9_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	182	2.0		PF00484	IPR001765; IPR036874	Reversible hydration of carbon dioxide
+R1D3Z5	R1D3Z5_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	79	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1D6Q6	R1D6Q6_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	898	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1DAV9	R1DAV9_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	254	2.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR018338; IPR023561; IPR036398; IPR041891	Reversible hydration of carbon dioxide
+R1DB40	R1DB40_EMIHU	Carbonic anhydrase	CA1	Emiliania huxleyi	2903	377	1.0	P:one-carbon metabolic process	PF00194	IPR001148; IPR002048; IPR011992; IPR018247; IPR023561; IPR036398; IPR041891	
+R1DEP3	R1DEP3_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	585	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1DLI8	R1DLI8_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	779	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1DPV7	R1DPV7_EMIHU	Gamma carbonic anhydrase	Gamma_CA_2	Emiliania huxleyi	2903	159	1.0			IPR050484	
+R1DUX3	R1DUX3_EMIHU	Gamma carbonic anhydrase	Gamma_CA_1	Emiliania huxleyi	2903	235	1.0			IPR011004; IPR047324; IPR050484	
+R1E9B7	R1E9B7_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	435	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1E9P1	R1E9P1_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	432	1.0		PF00484	IPR001765; IPR036874	
+R1ECQ7	R1ECQ7_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	585	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1F5E1	R1F5E1_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	619	2.0	P:bicarbonate transport; P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1F9E5	R1F9E5_EMIHU	Carbonic anhydrase		Emiliania huxleyi	2903	164	2.0		PF00194	IPR001148; IPR018338; IPR023561; IPR036398	Reversible hydration of carbon dioxide
+R1FAL1	R1FAL1_EMIHU	HCO3 transporter	SLC4-1	Emiliania huxleyi	2903	593	1.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1FKP4	R1FKP4_EMIHU	Bicarbonate transporter-like transmembrane domain-containing protein		Emiliania huxleyi	2903	610	2.0	P:monoatomic anion transport; P:monoatomic ion homeostasis	PF00955	IPR003020; IPR011531	
+R1FKU4	R1FKU4_EMIHU	carbonic anhydrase		Emiliania huxleyi	2903	301	2.0		PF00194	IPR001148; IPR023561; IPR036398; IPR041891	
