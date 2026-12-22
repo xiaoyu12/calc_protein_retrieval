@@ -1,0 +1,16 @@
+removed_accession	removed_protein_name	removed_organism	kept_accession	kept_organism	subcategory_label
+A0A0K0YB39	Perlucin-like protein-1	Mytilus galloprovincialis (Mediterranean mussel)	P86854	Mytilus galloprovincialis (Mediterranean mussel)	CTL
+A2ZE50	GDT1-like protein 3	Oryza sativa subsp. indica (Rice)	Q2R4J1	Oryza sativa subsp. japonica (Rice)	GDT1
+L8AX97	Solute carrier protein 4 family	Phaeodactylum tricornutum (Diatom)	B7FQY4	Phaeodactylum tricornutum (strain CCAP 1055/1)	SLC4
+Q5W8G5	Carbonic anhydrase (EC 4.2.1.1) (Carbonate dehydratase)	Phaeodactylum tricornutum (Diatom)	B7FXP8	Phaeodactylum tricornutum (strain CCAP 1055/1)	bCA
+D0ZTB2	Magnesium-transporting ATPase, P-type 1 (EC 7.2.2.14) (Mg(2+) transport ATPase, P-type 1)	Salmonella typhimurium (strain 14028s / SGSC 2262)	P36640	Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720)	OFF-ion
+H3JZ97	Prismalin-14	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	Q6F4C6	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	ShellMP-other
+M1QL16	Shematrin-3	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	P86951	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	Shematrin
+M1R9M8	Shematrin-2alpha	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	P86950	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	Shematrin
+M1RUZ1	Shematrin-1a	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	P86949	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	Shematrin
+P0ABB9	Magnesium-transporting ATPase, P-type 1 (EC 7.2.2.14) (Mg(2+) transport ATPase, P-type 1)	Escherichia coli O157:H7	P0ABB8	Escherichia coli (strain K12)	OFF-ion
+P0ABF0	Carbonic anhydrase 1 (EC 4.2.1.1) (Carbonate dehydratase 1)	Escherichia coli O157:H7	P0ABE9	Escherichia coli (strain K12)	bCA
+P0DSY2	Cell surface-binding protein OPG105 (Carbonic anhydrase homolog)	Variola virus	P0DSY1	Variola virus (isolate Human/India/Ind3/1967) (VARV) (Smallpox virus)	OFF-CA-like
+P9WPJ6	Beta-carbonic anhydrase 1 (Beta-CA 1) (EC 4.2.1.1) (Carbonate dehydratase 1) (mtCA 1)	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WPJ7	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	bCA
+P9WPJ8	Carbonic anhydrase 2 (Beta-CA 2) (EC 4.2.1.1) (Carbonate dehydratase 2) (mtCA 2)	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WPJ9	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	bCA
+P9WPS8	Probable cation-transporting ATPase F (EC 7.2.2.-)	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WPS9	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	P-ATPase-uncl

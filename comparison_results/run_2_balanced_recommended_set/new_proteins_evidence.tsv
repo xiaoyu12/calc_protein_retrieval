@@ -1,0 +1,2097 @@
+accession	organism	original_category	assigned_category	subcategory_label	subcategory_is_new	assignment_confidence	assignment_basis
+A0A0G2YHS6	Mytilus coruscus (Sea mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A0K0YB25	Mytilus coruscus (Sea mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A1E7ESD8	Fragilariopsis cylindrus CCMP1102	01	01	aCA	no	high	Pfam PF00194
+A0A1E7ESW5	Fragilariopsis cylindrus CCMP1102	01	01	aCA	no	high	Pfam PF00194
+A0A1E7F4J8	Fragilariopsis cylindrus CCMP1102	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5J7Y5	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5JQC3	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5JUR8	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5K728	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5K9B4	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KA43	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KAL0	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KJK0	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KQU3	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KRF9	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A1Z5KS04	Fistulifera solaris (Oleaginous diatom)	01	01	aCA	no	high	Pfam PF00194
+A0A448Z7W9	Pseudo-nitzschia multistriata	01	01	aCA	no	high	Pfam PF00194
+A0A4P7JQR0	Pteria sterna	01	01	aCA	no	high	Pfam PF00194
+A0A4V1E413	Margaritifera margaritifera (Freshwater pearl mussel)	03	01	aCA	no	medium	Fragment 100% identical to nacrein Q27908 (BLASTP)
+A0A6J8EAX1	Mytilus coruscus (Sea mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A6J8ECT4	Mytilus coruscus (Sea mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A8B8AX45	Crassostrea virginica (Eastern oyster)	01	01	aCA	no	high	Pfam PF00194
+A0A8S3SUX3	Mytilus edulis (Blue mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A8S3SXS7	Mytilus edulis (Blue mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A8S3T4E1	Mytilus edulis (Blue mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A8S3T9W9	Mytilus edulis (Blue mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A8S3TA58	Mytilus edulis (Blue mussel)	01	01	aCA	no	high	Pfam PF00194
+A0A9K3KE87	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3KGL8	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3KIM0	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3LBF1	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3LJ00	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3LKU8	Nitzschia inconspicua	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+A0A9K3LL03	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3M3B7	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3PCE0	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3PCG4	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3PCJ4	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3PQA6	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3PXW3	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9K3Q5A0	Nitzschia inconspicua	01	01	aCA	no	high	Pfam PF00194
+A0A9N8DSR4	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8EIX2	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8F1S6	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8H176	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8H698	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8HA77	Seminavis robusta	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+A0A9N8HJK5	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8HL07	Seminavis robusta	01	01	aCA	no	high	Pfam PF00194
+A0A9N8HUG7	Seminavis robusta	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+A0AAD2CC60	Cylindrotheca closterium	01	01	aCA	no	high	Pfam PF00194
+A0AAD2CNG5	Cylindrotheca closterium	01	01	aCA	no	high	Pfam PF00194
+A0AAD2G0N6	Cylindrotheca closterium	01	01	aCA	no	high	Pfam PF00194
+A0AAD3CQY2	Chaetoceros tenuissimus	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+A0AAD3CSH1	Chaetoceros tenuissimus	01	01	aCA	no	high	Pfam PF00194
+A0AAD8XZW0	Skeletonema marinoi	01	01	aCA	no	high	Pfam PF00194
+A0AAD9DAX6	Skeletonema marinoi	01	01	aCA	no	high	Pfam PF00194
+A0ABD3MDG5	Stephanodiscus triporus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3MEU7	Discostella pseudostelligera	01	01	aCA	no	high	Pfam PF00194
+A0ABD3MK32	Discostella pseudostelligera	01	01	aCA	no	high	Pfam PF00194
+A0ABD3MWY4	Cyclotella atomus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3N5A2	Discostella pseudostelligera	01	01	aCA	no	high	Pfam PF00194
+A0ABD3N9P6	Discostella pseudostelligera	01	01	aCA	no	high	Pfam PF00194
+A0ABD3NLR7	Stephanodiscus triporus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3NRD5	Stephanodiscus triporus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3NTQ5	Cyclotella atomus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3PJ15	Cyclotella cryptica	01	01	aCA	no	high	Pfam PF00194
+A0ABD3PZH9	Cyclotella cryptica	01	01	aCA	no	high	Pfam PF00194
+A0ABD3Q7M0	Cyclotella cryptica	01	01	aCA	no	high	Pfam PF00194
+A0ABD3QDS5	Stephanodiscus triporus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3QI65	Cyclotella atomus	01	01	aCA	no	high	Pfam PF00194
+A0ABD3RFM8	Cyclostephanos tholiformis	01	01	aCA	no	high	Pfam PF00194
+A0ABD3RW66	Cyclostephanos tholiformis	01	01	aCA	no	high	Pfam PF00194
+A0ABD3RXN2	Cyclostephanos tholiformis	01	01	aCA	no	high	Pfam PF00194
+A0ABD3RY77	Cyclostephanos tholiformis	01	01	aCA	no	high	Pfam PF00194
+A0ZSF2	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	01	01	aCA	no	high	Pfam PF00194
+A0ZSF3	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	01	01	aCA	no	high	Pfam PF00194
+A0ZSF4	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	01	01	aCA	no	high	Pfam PF00194
+A0ZSF5	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	01	01	aCA	no	high	Pfam PF00194
+A0ZSF6	Magallana nippona (Iwagaki oyster) (Crassostrea nippona)	01	01	aCA	no	high	Pfam PF00194
+A0ZSF7	Magallana nippona (Iwagaki oyster) (Crassostrea nippona)	01	01	aCA	no	high	Pfam PF00194
+A7MAQ2	Dioscorea japonica (Japanese yam)	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+B0BNN3	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+B3A0P2	Lottia gigantea (Giant owl limpet)	01	01	aCA	no	high	Pfam PF00194
+B3A0Q6	Lottia gigantea (Giant owl limpet)	01	01	aCA	no	high	Pfam PF00194
+B6CHA4	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	01	01	aCA	no	high	Pfam PF00194
+B7FNT2	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	aCA	no	high	Pfam PF00194
+B7FUE7	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	aCA	no	high	Pfam PF00194
+B7FUE9	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	aCA	no	high	Pfam PF00194
+B7FYB6	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	aCA	no	high	Pfam PF00194
+B7GA80	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	aCA	no	high	Pfam PF00194
+B8C025	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	aCA	no	high	Pfam PF00194
+B8C0V5	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	aCA	no	high	Pfam PF00194
+B8C0V8	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	aCA	no	high	Pfam PF00194
+B8V7P3	Acropora millepora (Staghorn coral) (Heteropora millepora)	01	01	aCA	no	high	Pfam PF00194
+F4HUC4	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+F4IHR4	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+F4JIK2	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+F5B6X1	Margaritifera margaritifera (Freshwater pearl mussel)	01	01	aCA	no	high	Pfam PF00194
+K0S5B9	Thalassiosira oceanica (Marine diatom)	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+K0TDZ9	Thalassiosira oceanica (Marine diatom)	01	01	aCA	no	high	Pfam PF00194
+O04846	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+O43570	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+O52535	Klebsiella pneumoniae	01	01	aCA	no	high	Pfam PF00194
+O52538	Pectobacterium carotovorum (Erwinia carotovora)	01	01	aCA	no	high	Pfam PF00194
+P00915	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P00916	Macaca mulatta (Rhesus macaque)	01	01	aCA	no	high	Pfam PF00194
+P00917	Equus caballus (Horse)	01	01	aCA	no	high	Pfam PF00194
+P00918	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P00919	Oryctolagus cuniculus (Rabbit)	01	01	aCA	no	high	Pfam PF00194
+P00920	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+P00921	Bos taurus (Bovine)	01	01	aCA	no	high	Pfam PF00194
+P00922	Ovis aries (Sheep)	01	01	aCA	no	high	Pfam PF00194
+P07450	Equus caballus (Horse)	01	01	aCA	no	high	Pfam PF00194
+P07451	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P07452	Oryctolagus cuniculus (Rabbit)	01	01	aCA	no	high	Pfam PF00194
+P07630	Gallus gallus (Chicken)	01	01	aCA	no	high	Pfam PF00194
+P08060	Ovis aries (Sheep)	01	01	aCA	no	high	Pfam PF00194
+P0DO50	Nesocodon mauritianus (Blue Mauritius bellflower) (Wahlenbergia mauritiana)	01	01	aCA	no	high	Pfam PF00194
+P0DXL1	Phlegmariurus tetrastichus (Tropical firmoss) (Lycopodium tetrastichum)	01	01	aCA	no	high	Pfam PF00194
+P0DXL2	Phlegmariurus tetrastichus (Tropical firmoss) (Lycopodium tetrastichum)	01	01	aCA	no	high	Pfam PF00194
+P0DXL3	Phlegmariurus tetrastichus (Tropical firmoss) (Lycopodium tetrastichum)	01	01	aCA	no	high	Pfam PF00194
+P0DXL4	Phlegmariurus tetrastichus (Tropical firmoss) (Lycopodium tetrastichum)	01	01	aCA	no	high	Pfam PF00194
+P0DXL5	Phlegmariurus tetrastichus (Tropical firmoss) (Lycopodium tetrastichum)	01	01	aCA	no	high	Pfam PF00194
+P13634	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+P14141	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+P16015	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+P18761	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+P18915	Bos taurus (Bovine)	01	01	aCA	no	high	Pfam PF00194
+P20507	Chlamydomonas reinhardtii (Chlamydomonas smithii)	01	01	aCA	no	high	Pfam PF00194
+P22748	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P23280	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P23589	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+P24258	Chlamydomonas reinhardtii (Chlamydomonas smithii)	01	01	aCA	no	high	Pfam PF00194
+P27139	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+P35217	Macaca nemestrina (Pig-tailed macaque)	01	01	aCA	no	high	Pfam PF00194
+P35218	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P43165	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+P43166	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+P48282	Ovis aries (Sheep)	01	01	aCA	no	high	Pfam PF00194
+P48283	Oryctolagus cuniculus (Rabbit)	01	01	aCA	no	high	Pfam PF00194
+P48284	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+P54212	Dunaliella salina (Green alga) (Protococcus salinus)	01	01	aCA	no	high	Pfam PF00194
+P83299	Chionodraco hamatus (Antarctic teleost icefish) (Chaenichthys rhinoceratus hamatus)	01	01	aCA	no	high	Pfam PF00194
+P84537	Lobophytum crassum (Soft coral)	01	01	aCA	no	high	InterPro IPR036398
+P86856	Mytilus californianus (California mussel)	01	01	aCA	no	high	Pfam PF00194
+P94170	Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576)	01	01	aCA	no	high	Pfam PF00194
+Q10462	Caenorhabditis elegans	01	01	aCA	no	high	Pfam PF00194
+Q16790	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+Q18932	Caenorhabditis elegans	01	01	aCA	no	high	Pfam PF00194
+Q1LZA1	Bos taurus (Bovine)	01	01	aCA	no	high	Pfam PF00194
+Q20781	Caenorhabditis elegans	01	01	aCA	no	high	Pfam PF00194
+Q27504	Caenorhabditis elegans	01	01	aCA	no	high	Pfam PF00194
+Q27908	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	01	01	aCA	no	high	Pfam PF00194
+Q3SZX4	Bos taurus (Bovine)	01	01	aCA	no	high	Pfam PF00194
+Q50940	Neisseria gonorrhoeae	01	01	aCA	no	high	Pfam PF00194
+Q5S1S4	Sus scrofa (Pig)	01	01	aCA	no	high	Pfam PF00194
+Q64444	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q66HG6	Rattus norvegicus (Rat)	01	01	aCA	no	high	Pfam PF00194
+Q6DAJ6	Pectobacterium atrosepticum (strain SCRI 1043 / ATCC BAA-672) (Erwinia carotovora subsp. atroseptica)	01	01	aCA	no	high	Pfam PF00194
+Q75N34	Dioscorea polystachya (Chinese yam)	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+Q75N35	Dioscorea polystachya (Chinese yam)	01	01	aCA	no	medium	Pfam PF00194; fused to another domain or a dioscorin storage protein
+Q7M316	Gorilla gorilla gorilla (Western lowland gorilla)	01	01	aCA	no	high	Pfam PF00194
+Q7M317	Pan troglodytes (Chimpanzee)	01	01	aCA	no	high	Pfam PF00194
+Q84UV8	Nicotiana langsdorffii x Nicotiana sanderae (Ornamental tobacco)	01	01	aCA	no	high	Pfam PF00194
+Q865C0	Canis lupus familiaris (Dog) (Canis familiaris)	01	01	aCA	no	high	Pfam PF00194
+Q8CI85	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q8HY33	Monodelphis domestica (Gray short-tailed opossum)	01	01	aCA	no	high	Pfam PF00194
+Q8L817	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+Q8N1Q1	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+Q8UWA5	Pseudaspius hakonensis (Big-scaled redfin) (Tribolodon hakonensis)	01	01	aCA	no	high	Pfam PF00194
+Q8VHB5	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q92051	Danio rerio (Zebrafish) (Brachydanio rerio)	01	01	aCA	no	high	Pfam PF00194
+Q95323	Bos taurus (Bovine)	01	01	aCA	no	high	Pfam PF00194
+Q99N23	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q9D6N1	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q9ERQ8	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q9FM99	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+Q9FYE3	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+Q9MZ30	Oryctolagus cuniculus (Rabbit)	01	01	aCA	no	high	Pfam PF00194
+Q9NL38	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	01	01	aCA	no	high	Pfam PF00194
+Q9QZA0	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q9SUB4	Arabidopsis thaliana (Mouse-ear cress)	01	01	aCA	no	high	Pfam PF00194
+Q9ULX7	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+Q9WVT6	Mus musculus (Mouse)	01	01	aCA	no	high	Pfam PF00194
+Q9Y2D0	Homo sapiens (Human)	01	01	aCA	no	high	Pfam PF00194
+A0A0D3JRH2	Emiliania huxleyi (strain CCMP1516)	01	01	bCA	no	high	Pfam PF00484
+A0A0M0JHL6	Chrysochromulina tobinii	01	01	bCA	no	high	Pfam PF00484
+A0A0M0JSS3	Chrysochromulina tobinii	01	01	bCA	no	high	Pfam PF00484
+A0A8J5X597	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+A0A8J5X954	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+A0A8J5XC92	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+A0A8J5XHF3	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+A0A8J5XL49	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+A0A9N8DNS6	Seminavis robusta	01	01	bCA	no	high	Pfam PF00484
+A0A9N8DS51	Seminavis robusta	01	01	bCA	no	high	Pfam PF00484
+A0A9N8DZY5	Seminavis robusta	01	01	bCA	no	high	Pfam PF00484
+A0A9N8EEF0	Seminavis robusta	01	01	bCA	no	high	Pfam PF00484
+A0AB34JPN4	Prymnesium parvum (Toxic golden alga)	01	01	bCA	no	high	Pfam PF00484
+A0R566	Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155) (Mycobacterium smegmatis)	01	01	bCA	no	high	Pfam PF00484
+A8XKV0	Caenorhabditis briggsae	01	01	bCA	no	high	Pfam PF00484
+B7FNU0	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	bCA	no	high	Pfam PF00484
+B7FXP8	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	bCA	no	high	Pfam PF00484
+O06983	Bacillus subtilis (strain 168)	01	01	bCA	no	high	Pfam PF00484
+O24855	Helicobacter pylori (strain ATCC 700392 / 26695) (Campylobacter pylori)	01	01	bCA	no	high	Pfam PF00484
+O34823	Bacillus subtilis (strain 168)	01	01	bCA	no	medium	InterPro IPR001765
+O34872	Bacillus subtilis (strain 168)	01	01	bCA	no	high	Pfam PF00484
+O94255	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	01	01	bCA	no	high	Pfam PF00484
+P0ABE9	Escherichia coli (strain K12)	01	01	bCA	no	high	Pfam PF00484
+P16016	Spinacia oleracea (Spinach)	01	01	bCA	no	high	Pfam PF00484
+P17067	Pisum sativum (Garden pea) (Lathyrus oleraceus)	01	01	bCA	no	high	Pfam PF00484
+P27134	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805) (Anacystis nidulans R2)	01	01	bCA	no	high	Pfam PF00484
+P27140	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+P27141	Nicotiana tabacum (Common tobacco)	01	01	bCA	no	high	Pfam PF00484
+P40880	Hordeum vulgare (Barley)	01	01	bCA	no	high	Pfam PF00484
+P42737	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+P45148	Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd)	01	01	bCA	no	high	Pfam PF00484
+P46281	Flaveria pringlei	01	01	bCA	no	high	Pfam PF00484
+P46510	Flaveria bidentis (Coastal plain yellowtops) (Ethulia bidentis)	01	01	bCA	no	high	Pfam PF00484
+P46511	Flaveria brownii (Brown's yellowtops)	01	01	bCA	no	high	Pfam PF00484
+P46512	Flaveria linearis (Narrowleaf yellowtops)	01	01	bCA	no	high	Pfam PF00484
+P46513	Flaveria linearis (Narrowleaf yellowtops)	01	01	bCA	no	high	Pfam PF00484
+P53615	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	01	01	bCA	no	high	Pfam PF00484
+P61517	Escherichia coli (strain K12)	01	01	bCA	no	high	Pfam PF00484
+P61518	Shigella flexneri	01	01	bCA	no	high	Pfam PF00484
+P64798	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	01	01	bCA	no	high	Pfam PF00484
+P9WPJ7	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	01	01	bCA	no	high	Pfam PF00484
+P9WPJ9	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	01	01	bCA	no	high	Pfam PF00484
+Q1RKM4	Rickettsia bellii (strain RML369-C)	01	01	bCA	no	low	Pfam PF20393 (putative carbonic anhydrase)
+Q22460	Caenorhabditis elegans	01	01	bCA	no	high	Pfam PF00484
+Q4UN78	Rickettsia felis (strain ATCC VR-1525 / URRWXCal2) (Rickettsia azadi)	01	01	bCA	no	low	Pfam PF20393 (putative carbonic anhydrase)
+Q54735	Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)	01	01	bCA	no	high	Pfam PF00484
+Q5AJ71	Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast)	01	01	bCA	no	high	Pfam PF00484
+Q5BCC5	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	01	01	bCA	no	high	Pfam PF00484
+Q5ENU0	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	bCA	no	high	Pfam PF00484
+Q5ENU1	Isochrysis galbana (Marine planktonic alga)	01	01	bCA	no	high	Pfam PF00484
+Q92JJ1	Rickettsia conorii (strain ATCC VR-613 / Malish 7)	01	01	bCA	no	low	Pfam PF20393 (putative carbonic anhydrase)
+Q945G8	Phaeodactylum tricornutum (Diatom)	01	01	bCA	no	high	Pfam PF00484
+Q94CE3	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+Q94CE4	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+Q9C6F5	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+Q9I262	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	01	01	bCA	no	high	Pfam PF00484
+Q9ZE95	Rickettsia prowazekii (strain Madrid E)	01	01	bCA	no	low	Pfam PF20393 (putative carbonic anhydrase)
+Q9ZN54	Helicobacter pylori (strain J99 / ATCC 700824) (Campylobacter pylori J99)	01	01	bCA	no	high	Pfam PF00484
+Q9ZUC2	Arabidopsis thaliana (Mouse-ear cress)	01	01	bCA	no	high	Pfam PF00484
+P40881	Methanosarcina thermophila (strain ATCC 43570 / DSM 1825 / OCM 12 / VKM B-1830 / TM-1)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q57752	Methanocaldococcus jannaschii (strain ATCC 43067 / DSM 2661 / JAL-1 / JCM 10045 / NBRC 100440) (Methanococcus jannaschii)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q5KW03	Geobacillus kaustophilus (strain HTA426)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q8DKB5	Thermosynechococcus vestitus (strain NIES-2133 / IAM M-273 / BP-1)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q8YYI3	Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q94AU7	Arabidopsis thaliana (Mouse-ear cress)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q9C6B3	Arabidopsis thaliana (Mouse-ear cress)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+Q9FMV1	Arabidopsis thaliana (Mouse-ear cress)	01	01	gCA	no	medium	InterPro IPR011004 (gamma-CA)
+Q9FWR5	Arabidopsis thaliana (Mouse-ear cress)	01	01	gCA	no	high	InterPro IPR011004 (gamma-CA)
+A0A096X8J7	Danio rerio (Zebrafish) (Brachydanio rerio)	01	01	SLC4	no	high	Pfam PF00955
+A0A1E7EP27	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	high	Pfam PF00955
+A0A1E7EWK1	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1E7F478	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	high	Pfam PF00955
+A0A1E7FTM0	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	high	Pfam PF00955
+A0A1E7FWX8	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	high	Pfam PF00955
+A0A1E7FYZ9	Fragilariopsis cylindrus CCMP1102	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1Z5J7F8	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5J9W9	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1Z5JIP7	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1Z5JKD1	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5JW55	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5KB58	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1Z5KB94	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A1Z5KC09	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5KL92	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5KMH9	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5KMJ0	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A1Z5KN74	Fistulifera solaris (Oleaginous diatom)	01	01	SLC4	no	high	Pfam PF00955
+A0A448ZDM5	Pseudo-nitzschia multistriata	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A448ZG45	Pseudo-nitzschia multistriata	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A448ZIG5	Pseudo-nitzschia multistriata	01	01	SLC4	no	high	Pfam PF00955
+A0A448ZKF4	Pseudo-nitzschia multistriata	01	01	SLC4	no	high	Pfam PF00955
+A0A494BA31	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5XHF4	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5XKX5	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5XPQ3	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5XRI7	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5XVK2	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A8J5Y0U1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3K559	Nitzschia inconspicua	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A9K3K5J0	Nitzschia inconspicua	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A9K3K931	Nitzschia inconspicua	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3K948	Nitzschia inconspicua	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3LMA8	Nitzschia inconspicua	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3PC43	Nitzschia inconspicua	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3PE30	Nitzschia inconspicua	01	01	SLC4	no	high	Pfam PF00955
+A0A9K3Q4X1	Nitzschia inconspicua	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A9N8DHE0	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8DJP5	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8DM60	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8DMI4	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8DQ87	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8DT53	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8E5S7	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8ENC2	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8EPZ1	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8EVD9	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8F1Q8	Seminavis robusta	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0A9N8H4E8	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0A9N8HUG8	Seminavis robusta	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2CC85	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2CE22	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2CEA4	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2CIK7	Cylindrotheca closterium	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0AAD2CKI1	Cylindrotheca closterium	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0AAD2CLP4	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2CZ44	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2FCJ8	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2FG00	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2FHN5	Cylindrotheca closterium	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0AAD2FIE7	Cylindrotheca closterium	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+A0AAD2FQB4	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2G881	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2JH66	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2JHA5	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2JN59	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD2JN60	Cylindrotheca closterium	01	01	SLC4	no	high	Pfam PF00955
+A0AAD3CP19	Chaetoceros tenuissimus	01	01	SLC4	no	high	Pfam PF00955
+A0AAD3CZI9	Chaetoceros tenuissimus	01	01	SLC4	no	high	Pfam PF00955
+A0AAD3DCD1	Chaetoceros tenuissimus	01	01	SLC4	no	high	Pfam PF00955
+A0AAD8Y4I1	Skeletonema marinoi	01	01	SLC4	no	high	Pfam PF00955
+A0AAD9DGB3	Skeletonema marinoi	01	01	SLC4	no	high	Pfam PF00955
+A0AAD9DGR1	Skeletonema marinoi	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3MHG2	Discostella pseudostelligera	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3MKX3	Discostella pseudostelligera	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3MXZ7	Cyclotella atomus	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3PHY5	Cyclotella cryptica	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3PU84	Stephanodiscus triporus	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3PZ05	Stephanodiscus triporus	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3QAM8	Cyclotella cryptica	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3QCG4	Cyclotella atomus	01	01	SLC4	no	high	Pfam PF00955
+A0ABD3ST26	Cyclostephanos tholiformis	01	01	SLC4	no	high	Pfam PF00955
+A2AJN7	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+B1MTL0	Plecturocebus moloch (Dusky titi monkey) (Callicebus moloch)	01	01	SLC4	no	high	Pfam PF00955
+B5Y5V6	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+B7FQY4	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7FXP9	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7FYF1	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7S435	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7S436	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7S437	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B7S485	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+B7S4D4	Phaeodactylum tricornutum (strain CCAP 1055/1)	01	01	SLC4	no	high	Pfam PF00955
+B8BQB7	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	SLC4	no	high	Pfam PF00955
+B8BQU6	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	SLC4	no	high	Pfam PF00955
+B8C6G1	Thalassiosira pseudonana (Marine diatom) (Cyclotella nana)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+E9Q3M5	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+K0R6Q0	Thalassiosira oceanica (Marine diatom)	01	01	SLC4	no	medium	Pfam PF00955; PANTHER subfamily shared with boron transporters, so substrate uncertain
+K0RGM9	Thalassiosira oceanica (Marine diatom)	01	01	SLC4	no	high	Pfam PF00955
+K0RMW8	Thalassiosira oceanica (Marine diatom)	01	01	SLC4	no	high	Pfam PF00955
+K0SD84	Thalassiosira oceanica (Marine diatom)	01	01	SLC4	no	high	Pfam PF00955
+K0SIG1	Thalassiosira oceanica (Marine diatom)	01	01	SLC4	no	high	Pfam PF00955
+L8B080	Phaeodactylum tricornutum (Diatom)	01	01	SLC4	no	high	Pfam PF00955
+L8B081	Phaeodactylum tricornutum (Diatom)	01	01	SLC4	no	high	Pfam PF00955
+L8B0B5	Phaeodactylum tricornutum (Diatom)	01	01	SLC4	no	high	Pfam PF00955
+L8B0J4	Phaeodactylum tricornutum (Diatom)	01	01	SLC4	no	high	Pfam PF00955
+O13134	Ambystoma tigrinum (Eastern tiger salamander)	01	01	SLC4	no	high	Pfam PF00955
+O18917	Oryctolagus cuniculus (Rabbit)	01	01	SLC4	no	high	Pfam PF00955
+O88343	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+P02730	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+P04919	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+P04920	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+P13808	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+P15575	Gallus gallus (Chicken)	01	01	SLC4	no	high	Pfam PF00955
+P16283	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+P23347	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+P23348	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+P23562	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+P32847	Oncorhynchus mykiss (Rainbow trout) (Salmo gairdneri)	01	01	SLC4	no	high	Pfam PF00955
+P48746	Oryctolagus cuniculus (Rabbit)	01	01	SLC4	no	high	Pfam PF00955
+P48751	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q2Y0W8	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q32LP4	Bos taurus (Bovine)	01	01	SLC4	no	high	Pfam PF00955
+Q4U116	Sus scrofa (Pig)	01	01	SLC4	no	high	Pfam PF00955
+Q5DTL9	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+Q5RB85	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	01	01	SLC4	no	high	Pfam PF00955
+Q5RD44	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	01	01	SLC4	no	high	Pfam PF00955
+Q6RI88	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q6RVG2	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q6SJP2	Equus caballus (Horse)	01	01	SLC4	no	high	Pfam PF00955
+Q6U841	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q80ZA5	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q8BTY2	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+Q8JZR6	Mus musculus (Mouse)	01	01	SLC4	no	high	Pfam PF00955
+Q8K4V2	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q8NBS3	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q96Q91	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q9BY07	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q9GKY1	Oryctolagus cuniculus (Rabbit)	01	01	SLC4	no	high	Pfam PF00955
+Q9GL77	Bos taurus (Bovine)	01	01	SLC4	no	high	Pfam PF00955
+Q9JI66	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q9R1N3	Rattus norvegicus (Rat)	01	01	SLC4	no	high	Pfam PF00955
+Q9XSZ4	Oryctolagus cuniculus (Rabbit)	01	01	SLC4	no	high	Pfam PF00955
+Q9Y6M7	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q9Y6R1	Homo sapiens (Human)	01	01	SLC4	no	high	Pfam PF00955
+Q9Z0S8	Cavia porcellus (Guinea pig)	01	01	SLC4	no	high	Pfam PF00955
+Q8YT18	Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576)	01	01	iCA	yes	high	Pfam PF27546
+O85042	Halothiobacillus neapolitanus (strain ATCC 23641 / DSM 15147 / CIP 104769 / NCIMB 8539 / c2) (Thiobacillus neapolitanus)	01	01	csoSCA	yes	high	Pfam PF08936
+Q31HD6	Hydrogenovibrio crunogenus (strain DSM 25203 / XCL-2) (Thiomicrospira crunogena)	01	01	csoSCA	yes	high	Pfam PF08936
+Q7TTT8	Parasynechococcus marenigrum (strain WH8102)	01	01	csoSCA	yes	high	Pfam PF08936
+Q7V2C7	Prochlorococcus marinus subsp. pastoris (strain CCMP1986 / NIES-2087 / MED4)	01	01	csoSCA	yes	high	Pfam PF08936
+Q7V6G1	Prochlorococcus marinus (strain MIT 9313)	01	01	csoSCA	yes	high	Pfam PF08936
+A0A0M0K5Z3	Chrysochromulina tobinii	02	02	CAX	no	medium	PANTHER PTHR31503
+A0A0M0LSD4	Chrysochromulina tobinii	02	02	CAX	no	medium	PANTHER PTHR31503
+A0A8J5XCD1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	CAX	no	medium	PANTHER PTHR31503
+A0A8J5XPE1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	CAX	no	medium	PANTHER PTHR31503
+A0A8J6C577	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	CAX	no	medium	PANTHER PTHR31503
+A0A8J6CJP2	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	CAX	no	medium	PANTHER PTHR31503
+J9VDQ4	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	02	02	CAX	no	high	PANTHER PTHR31503
+O34840	Bacillus subtilis (strain 168)	02	02	CAX	no	high	PANTHER PTHR31503
+O59768	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	CAX	no	high	PANTHER PTHR31503
+P42839	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CAX	no	low	PANTHER PTHR31503
+P74072	Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)	02	02	CAX	no	high	PANTHER PTHR31503
+Q39253	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q39254	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q5KQN0	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q5KTQ9	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q5QNI2	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q5TKG3	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q6K1C4	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q6K3R5	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q6YXZ1	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q75XW3	Aphanothece halophytica	02	02	CAX	no	high	PANTHER PTHR31503
+Q769E5	Oryza sativa subsp. japonica (Rice)	02	02	CAX	no	high	PANTHER PTHR31503
+Q8L636	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q8L783	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q93Z81	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q945S5	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q99385	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CAX	no	high	PANTHER PTHR31503
+Q9LFZ8	Arabidopsis thaliana (Mouse-ear cress)	02	02	CAX	no	high	PANTHER PTHR31503
+Q9P7B3	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	CAX	no	low	PANTHER PTHR31503
+F1NXU8	Gallus gallus (Chicken)	02	02	CCX	no	high	PANTHER PTHR12266
+O04034	Arabidopsis thaliana (Mouse-ear cress)	02	02	CCX	no	high	PANTHER PTHR12266
+O16242	Caenorhabditis elegans	02	02	CCX	no	high	PANTHER PTHR12266
+P34315	Caenorhabditis elegans	02	02	CCX	no	high	PANTHER PTHR12266
+P34322	Caenorhabditis elegans	02	02	CCX	no	high	PANTHER PTHR12266
+P47144	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CCX	no	high	PANTHER PTHR12266
+P87122	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	CCX	no	high	PANTHER PTHR12266
+Q12424	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CCX	no	high	PANTHER PTHR12266
+Q6AXS0	Rattus norvegicus (Rat)	02	02	CCX	no	high	PANTHER PTHR12266
+Q6J4K2	Homo sapiens (Human)	02	02	CCX	no	high	PANTHER PTHR12266
+Q925Q3	Mus musculus (Mouse)	02	02	CCX	no	high	PANTHER PTHR12266
+Q9FKP1	Arabidopsis thaliana (Mouse-ear cress)	02	02	CCX	no	high	PANTHER PTHR12266
+Q9FKP2	Arabidopsis thaliana (Mouse-ear cress)	02	02	CCX	no	high	PANTHER PTHR12266
+Q9LJI2	Arabidopsis thaliana (Mouse-ear cress)	02	02	CCX	no	high	PANTHER PTHR12266
+Q9SYG9	Arabidopsis thaliana (Mouse-ear cress)	02	02	CCX	no	high	PANTHER PTHR12266
+A0A0M0J6V5	Chrysochromulina tobinii	02	02	NCKX	no	medium	PANTHER PTHR10846
+A0A8J5X3M6	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCKX	no	medium	PANTHER PTHR10846
+A0A8J5X6I5	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCKX	no	medium	PANTHER PTHR10846
+A0A8J5XE18	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCKX	no	medium	PANTHER PTHR10846
+A0A8J6CDV9	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCKX	no	medium	PANTHER PTHR10846
+A0A8J6CGR6	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCKX	no	medium	PANTHER PTHR10846
+O46383	Bison bison (American bison) (Bos bison)	02	02	NCKX	no	high	PANTHER PTHR10846
+O54701	Rattus norvegicus (Rat)	02	02	NCKX	no	high	PANTHER PTHR10846
+O60721	Homo sapiens (Human)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q28139	Bos taurus (Bovine)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q49SH1	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q71RS6	Homo sapiens (Human)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q8BUN9	Mus musculus (Mouse)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q8C261	Mus musculus (Mouse)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q8CGQ8	Mus musculus (Mouse)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q8NFF2	Homo sapiens (Human)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q91WD8	Mus musculus (Mouse)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q99PD7	Mus musculus (Mouse)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9EPQ0	Rattus norvegicus (Rat)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9HC58	Homo sapiens (Human)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9IAL7	Gallus gallus (Chicken)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9IAL8	Gallus gallus (Chicken)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9QZM6	Rattus norvegicus (Rat)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9U6A0	Drosophila melanogaster (Fruit fly)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9UI40	Homo sapiens (Human)	02	02	NCKX	no	high	PANTHER PTHR10846
+Q9VN12	Drosophila melanogaster (Fruit fly)	02	02	NCKX	no	high	PANTHER PTHR10846
+A0A8J5X5F6	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XB28	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XCQ1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XDQ1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XF28	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XK36	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J5XLQ7	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J6C025	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J6C8P1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J6CAK0	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0A8J6CBG1	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0AB34IER6	Prymnesium parvum (Toxic golden alga)	02	02	NCX	no	medium	PANTHER PTHR11878
+A0AB34K875	Prymnesium parvum (Toxic golden alga)	02	02	NCX	no	medium	PANTHER PTHR11878
+P23685	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	NCX	no	high	PANTHER PTHR11878
+P32418	Homo sapiens (Human)	02	02	NCX	no	high	PANTHER PTHR11878
+P48765	Bos taurus (Bovine)	02	02	NCX	no	high	PANTHER PTHR11878
+P48766	Cavia porcellus (Guinea pig)	02	02	NCX	no	high	PANTHER PTHR11878
+P48767	Felis catus (Cat) (Felis silvestris catus)	02	02	NCX	no	high	PANTHER PTHR11878
+P48768	Rattus norvegicus (Rat)	02	02	NCX	no	high	PANTHER PTHR11878
+P57103	Homo sapiens (Human)	02	02	NCX	no	high	PANTHER PTHR11878
+P70414	Mus musculus (Mouse)	02	02	NCX	no	high	PANTHER PTHR11878
+P70549	Rattus norvegicus (Rat)	02	02	NCX	no	high	PANTHER PTHR11878
+Q01728	Rattus norvegicus (Rat)	02	02	NCX	no	high	PANTHER PTHR11878
+Q8K596	Mus musculus (Mouse)	02	02	NCX	no	high	PANTHER PTHR11878
+Q9UPR5	Homo sapiens (Human)	02	02	NCX	no	high	PANTHER PTHR11878
+Q9VDG5	Drosophila melanogaster (Fruit fly)	02	02	NCX	no	high	PANTHER PTHR11878
+S4R2P9	Mus musculus (Mouse)	02	02	NCX	no	high	PANTHER PTHR11878
+P31801	Escherichia coli (strain K12)	02	02	CaCA-uncl	no	medium	PANTHER PTHR37958
+P45394	Escherichia coli (strain K12)	02	02	CaCA-uncl	no	medium	PANTHER PTHR10846, prokaryotic member
+P55471	Sinorhizobium fredii (strain NBRC 101917 / NGR234)	02	02	CaCA-uncl	no	medium	PANTHER PTHR37958
+Q0ZAI3	Alkalimonas amylolytica	02	02	CaCA-uncl	no	medium	PANTHER PTHR10846, prokaryotic member
+Q57556	Methanocaldococcus jannaschii (strain ATCC 43067 / DSM 2661 / JAL-1 / JCM 10045 / NBRC 100440) (Methanococcus jannaschii)	02	02	CaCA-uncl	no	medium	PANTHER PTHR10846, prokaryotic member
+Q8TPA6	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	02	02	CaCA-uncl	no	medium	PANTHER PTHR10846, prokaryotic member
+P54642	Dictyostelium discoideum (Social amoeba)	02	02	V-ATPase	no	high	PANTHER PTHR10263
+Q24810	Entamoeba histolytica (strain ATCC 30459 / HM-1:IMSS / ABRM)	02	02	V-ATPase	no	high	PANTHER PTHR10263
+A2VDL6	Bos taurus (Bovine)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+D2WKD8	Sus scrofa (Pig)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P04074	Ovis aries (Sheep)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P05023	Homo sapiens (Human)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P05024	Sus scrofa (Pig)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P05025	Tetronarce californica (Pacific electric ray) (Torpedo californica)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P06685	Rattus norvegicus (Rat)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P06686	Rattus norvegicus (Rat)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P06687	Rattus norvegicus (Rat)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P09572	Gallus gallus (Chicken)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P13607	Drosophila melanogaster (Fruit fly)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P13637	Homo sapiens (Human)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P17326	Artemia franciscana (Brine shrimp) (Artemia sanfranciscana)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P18907	Equus caballus (Horse)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P24797	Gallus gallus (Chicken)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P24798	Gallus gallus (Chicken)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P25489	Catostomus commersonii (White sucker) (Cyprinus commersonnii)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P28774	Artemia franciscana (Brine shrimp) (Artemia sanfranciscana)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P30714	Rhinella marina (Cane toad) (Bufo marinus)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P35317	Hydra vulgaris (Hydra) (Hydra attenuata)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P50993	Homo sapiens (Human)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P50997	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+P58312	Oreochromis mossambicus (Mozambique tilapia) (Tilapia mossambica)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q08DA1	Bos taurus (Bovine)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q13733	Homo sapiens (Human)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q5RCD8	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q5RDR3	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q64541	Rattus norvegicus (Rat)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q6PIC6	Mus musculus (Mouse)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q6PIE5	Mus musculus (Mouse)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q6RWA9	Taenia solium (Pork tapeworm)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q8VDN2	Mus musculus (Mouse)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q92030	Anguilla anguilla (European freshwater eel) (Muraena anguilla)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q92123	Xenopus laevis (African clawed frog)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q9N0Z6	Oryctolagus cuniculus (Rabbit)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q9WV27	Mus musculus (Mouse)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+Q9YH26	Oreochromis mossambicus (Mozambique tilapia) (Tilapia mossambica)	02	02	NKA	no	high	PANTHER PTHR43294; UniProt name
+A0A0D3KGY4	Emiliania huxleyi (strain CCMP1516)	02	02	SERCA	no	medium	PANTHER PTHR42861; UniProt name
+A0A125YIC2	Toxoplasma gondii (strain ATCC 50611 / Me49)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+A0A8J5XB82	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	SERCA	no	medium	PANTHER PTHR42861; UniProt name
+A0A8J5XFV0	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	SERCA	no	medium	PANTHER PTHR42861; UniProt name
+A0A8J5XUP0	Diacronema lutheri (Unicellular marine alga) (Monochrysis lutheri)	02	02	SERCA	no	medium	PANTHER PTHR42861; UniProt name
+A0AB34JMQ3	Prymnesium parvum (Toxic golden alga)	02	02	SERCA	no	medium	PANTHER PTHR42861; UniProt name
+A7L9Z8	Mus musculus (Mouse)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O14983	Homo sapiens (Human)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O23087	Arabidopsis thaliana (Mouse-ear cress)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O34431	Bacillus subtilis (strain 168)	02	02	SERCA	no	medium	UniProt calcium ATPase; closest existing protein is SERCA-type (BLASTP)
+O43108	Yarrowia lipolytica (strain CLIB 122 / E 150) (Yeast) (Candida lipolytica)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O46674	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O55143	Mus musculus (Mouse)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O59868	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O75185	Homo sapiens (Human)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+O77696	Sus scrofa (Pig)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P04191	Oryctolagus cuniculus (Rabbit)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P11507	Rattus norvegicus (Rat)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P11607	Sus scrofa (Pig)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P13585	Gallus gallus (Chicken)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P13586	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P16615	Homo sapiens (Human)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P18596	Rattus norvegicus (Rat)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P20647	Oryctolagus cuniculus (Rabbit)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P22700	Drosophila melanogaster (Fruit fly)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P35315	Trypanosoma brucei brucei	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P35316	Artemia franciscana (Brine shrimp) (Artemia sanfranciscana)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P37278	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805) (Anacystis nidulans R2)	02	02	SERCA	no	medium	UniProt calcium ATPase; closest existing protein is SERCA-type (BLASTP)
+P54209	Dunaliella bioculata (Green alga)	02	02	SERCA	no	medium	UniProt calcium ATPase; closest existing protein is SERCA-type (BLASTP)
+P57709	Bos taurus (Bovine)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P70083	Makaira nigricans (Atlantic blue marlin)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P86911	Chionoecetes opilio (Atlantic snow crab) (Cancer opilio)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P92939	Arabidopsis thaliana (Mouse-ear cress)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+P98194	Homo sapiens (Human)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q00779	Felis catus (Cat) (Felis silvestris catus)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q03669	Gallus gallus (Chicken)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q08853	Plasmodium falciparum (isolate K1 / Thailand)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q0VCY0	Bos taurus (Bovine)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q292Q0	Drosophila pseudoobscura pseudoobscura (Fruit fly)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q42883	Solanum lycopersicum (Tomato) (Lycopersicon esculentum)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q4WHC8	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) (Neosartorya fumigata)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q4WND5	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) (Neosartorya fumigata)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q5R5K5	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q64518	Mus musculus (Mouse)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q64566	Rattus norvegicus (Rat)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q64578	Rattus norvegicus (Rat)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q73E41	Bacillus cereus (strain ATCC 10987 / NRS 248)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q7PPA5	Anopheles gambiae (African malaria mosquito)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q7ZW18	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q80XR2	Mus musculus (Mouse)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q8R429	Mus musculus (Mouse)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q8R4C1	Rattus norvegicus (Rat)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q8Y8Q5	Listeria monocytogenes serovar 1/2a (strain ATCC BAA-679 / EGD-e)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q92105	Pelophylax lessonae (Pool frog) (Rana lessonae)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q93084	Homo sapiens (Human)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q9CFU9	Lactococcus lactis subsp. lactis (strain IL1403) (Streptococcus lactis)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q9SY55	Arabidopsis thaliana (Mouse-ear cress)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q9XES1	Arabidopsis thaliana (Mouse-ear cress)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+Q9YGL9	Gallus gallus (Chicken)	02	02	SERCA	no	high	PANTHER PTHR42861; UniProt name
+A0AB34JU46	Prymnesium parvum (Toxic golden alga)	02	02	PMCA	no	medium	PANTHER PTHR24093; UniProt name
+A0AB34JX13	Prymnesium parvum (Toxic golden alga)	02	02	PMCA	no	medium	PANTHER PTHR24093; UniProt name
+D3K0R6	Bos taurus (Bovine)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+G5E829	Mus musculus (Mouse)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+G5EFR6	Caenorhabditis elegans	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+J9VQQ3	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+O22218	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+O64806	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+O81108	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P11505	Rattus norvegicus (Rat)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P11506	Rattus norvegicus (Rat)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P20020	Homo sapiens (Human)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P23220	Sus scrofa (Pig)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P23634	Homo sapiens (Human)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P38929	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P54678	Dictyostelium discoideum (Social amoeba)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+P58165	Oreochromis mossambicus (Mozambique tilapia) (Tilapia mossambica)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q00804	Oryctolagus cuniculus (Rabbit)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q01814	Homo sapiens (Human)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q16720	Homo sapiens (Human)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q2QMX9	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q2QY12	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q2RAS0	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q37145	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q64542	Rattus norvegicus (Rat)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q64568	Rattus norvegicus (Rat)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q65X71	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q6ATV4	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q6Q477	Mus musculus (Mouse)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q7X8B5	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q7XEK4	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q8RUN1	Oryza sativa subsp. japonica (Rice)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q98SH2	Gallus gallus (Chicken)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9HDW7	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9LF79	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9LIK7	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9LU41	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9LY77	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9M2L4	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9R0K7	Mus musculus (Mouse)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+Q9SZR1	Arabidopsis thaliana (Mouse-ear cress)	02	02	PMCA	no	high	PANTHER PTHR24093; UniProt name
+A0R3Y2	Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155) (Mycobacterium smegmatis)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+O53114	Mycobacterium leprae (strain TN)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR24093; UniProt name
+P0A505	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+P37367	Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR43294; UniProt name
+P47317	Mycoplasmoides genitalium (strain ATCC 33530 / DSM 19775 / NCTC 10195 / G37) (Mycoplasma genitalium)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+P63688	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR43294; UniProt name
+P78036	Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) (Mycoplasma pneumoniae)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+P9WPS4	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR24093; UniProt name
+P9WPS5	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR24093; UniProt name
+P9WPS9	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR43294; UniProt name
+P9WPT0	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+P9WPT1	Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	02	02	P-ATPase-uncl	no	low	PANTHER PTHR42861; UniProt name
+A2YXC7	Oryza sativa subsp. indica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+B8AAM2	Oryza sativa subsp. indica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+B9G125	Oryza sativa subsp. japonica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+P38301	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	GDT1	yes	high	PANTHER PTHR12608
+P52875	Mus musculus (Mouse)	02	02	GDT1	yes	high	PANTHER PTHR12608
+P52876	Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q10320	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q2R2Z4	Oryza sativa subsp. japonica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q2R4J1	Oryza sativa subsp. japonica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q4V899	Rattus norvegicus (Rat)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q5NAY7	Oryza sativa subsp. japonica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q6ZIB9	Oryza sativa subsp. japonica (Rice)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q93Y38	Arabidopsis thaliana (Mouse-ear cress)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q94AX5	Arabidopsis thaliana (Mouse-ear cress)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q9C6M1	Arabidopsis thaliana (Mouse-ear cress)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q9HC07	Homo sapiens (Human)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q9P7Q0	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q9SX28	Arabidopsis thaliana (Mouse-ear cress)	02	02	GDT1	yes	high	PANTHER PTHR12608
+Q9T0H9	Arabidopsis thaliana (Mouse-ear cress)	02	02	GDT1	yes	high	PANTHER PTHR12608
+P09626	Rattus norvegicus (Rat)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P19156	Sus scrofa (Pig)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P20648	Homo sapiens (Human)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P27112	Oryctolagus cuniculus (Rabbit)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P50996	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P54707	Homo sapiens (Human)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+P54708	Rattus norvegicus (Rat)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q64392	Cavia porcellus (Guinea pig)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q64436	Mus musculus (Mouse)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q92036	Rhinella marina (Cane toad) (Bufo marinus)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q92126	Xenopus laevis (African clawed frog)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q9TV52	Oryctolagus cuniculus (Rabbit)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+Q9Z1W8	Mus musculus (Mouse)	02	02	HKA	yes	high	PANTHER PTHR43294; UniProt name
+C9D7C2	Apis mellifera (Honeybee)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+J9VTB0	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O00555	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O14234	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O35505	Cavia porcellus (Guinea pig)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O42398	Gallus gallus (Chicken)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O43497	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O54898	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O55017	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O57483	Aquarana catesbeiana (American bullfrog) (Rana catesbeiana)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O60840	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O73700	Gallus gallus (Chicken)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O73705	Gallus gallus (Chicken)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O73706	Gallus gallus (Chicken)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O73707	Gallus gallus (Chicken)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O88427	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+O95180	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P07293	Oryctolagus cuniculus (Rabbit)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P15381	Oryctolagus cuniculus (Rabbit)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P22002	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P22316	Cyprinus carpio (Common carp)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P27732	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P27884	Oryctolagus cuniculus (Rabbit)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P50077	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P54282	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P56698	Diplobatis ommata (Ocellated electric ray) (Discopyge ommata)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P56699	Diplobatis ommata (Ocellated electric ray) (Discopyge ommata)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P91645	Drosophila melanogaster (Fruit fly)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+P97445	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q00975	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q01668	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q01815	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q02294	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q02343	Oryctolagus cuniculus (Rabbit)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q02485	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q02789	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q05152	Oryctolagus cuniculus (Rabbit)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q07652	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q13698	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q13936	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q15878	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q24270	Drosophila melanogaster (Fruit fly)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q25452	Musca domestica (House fly)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q61290	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q99244	Mesocricetus auratus (Golden hamster)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q99246	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q9EQ60	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q9JIS7	Mus musculus (Mouse)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q9P0X4	Homo sapiens (Human)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+Q9Z0Y8	Rattus norvegicus (Rat)	02	02	CaV-alpha1	yes	high	PANTHER PTHR45628
+A8XP97	Caenorhabditis briggsae	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+D4A055	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+E7F5Q0	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+O00305	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+O08532	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+O60359	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+O70578	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+O88602	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+P13806	Oryctolagus cuniculus (Rabbit)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+P19517	Oryctolagus cuniculus (Rabbit)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P19518	Oryctolagus cuniculus (Rabbit)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+P34374	Caenorhabditis elegans	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+P54283	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54284	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54285	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54286	Oryctolagus cuniculus (Rabbit)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54287	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54288	Oryctolagus cuniculus (Rabbit)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+P54289	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+P54290	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+P62955	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+P62956	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+P62957	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+P97707	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q02641	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q06432	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q08289	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q08DE1	Bos taurus (Bovine)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q0VD05	Bos taurus (Bovine)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q2MJQ7	Sus scrofa (Pig)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q4R589	Macaca fascicularis (Crab-eating macaque) (Cynomolgus monkey)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q5BI42	Drosophila melanogaster (Fruit fly)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q5R5X2	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q5RJF7	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q5VU97	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q6PDJ1	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q6PHS9	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q71RJ2	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q7Z3S7	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q8CC27	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q8CFG5	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q8CFG6	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q8IZS8	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q8R0S4	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q8R3Z5	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q8VGC3	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q8VHW1	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR31767
+Q8VHW2	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8VHW3	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q8VHW4	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8VHW5	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8VHW7	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q8VHW8	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8VHW9	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8VHX0	Rattus norvegicus (Rat)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q8WXS4	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR31767
+Q8WXS5	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9BXT2	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR15025
+Q9JJV3	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR31767
+Q9JJV4	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9JJV5	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9MZL3	Bos taurus (Bovine)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q9MZL5	Bos taurus (Bovine)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q9MZL7	Bos taurus (Bovine)	02	02	CaV-aux	yes	high	PANTHER PTHR11824
+Q9NY47	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+Q9UBN1	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9UF02	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9Y698	Homo sapiens (Human)	02	02	CaV-aux	yes	high	PANTHER PTHR12107
+Q9Z1L5	Mus musculus (Mouse)	02	02	CaV-aux	yes	high	PANTHER PTHR10166
+A0A5F8MPU3	Mus musculus (Mouse)	02	02	CatSper	yes	high	PANTHER PTHR21665
+A2ARP9	Mus musculus (Mouse)	02	02	CatSper	yes	high	PANTHER PTHR46923
+Q6AXP6	Rattus norvegicus (Rat)	02	02	CatSper	yes	high	PANTHER PTHR46923
+Q7RTX7	Homo sapiens (Human)	02	02	CatSper	yes	high	PANTHER PTHR47077
+Q80W99	Mus musculus (Mouse)	02	02	CatSper	yes	high	PANTHER PTHR47131
+Q86XQ3	Homo sapiens (Human)	02	02	CatSper	yes	high	PANTHER PTHR47131
+Q8BVN3	Mus musculus (Mouse)	02	02	CatSper	yes	high	PANTHER PTHR47077
+Q8NEC5	Homo sapiens (Human)	02	02	CatSper	yes	high	PANTHER PTHR47193
+Q91ZR5	Mus musculus (Mouse)	02	02	CatSper	yes	high	PANTHER PTHR47193
+Q96P56	Homo sapiens (Human)	02	02	CatSper	yes	high	PANTHER PTHR46923
+A0A0R4IMY7	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	TRP	yes	high	PANTHER PTHR13800
+A0A1D5PXA5	Gallus gallus (Chicken)	02	02	TRP	yes	high	PANTHER PTHR10582
+A2A259	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+A7T1N0	Nematostella vectensis (Starlet sea anemone)	02	02	TRP	yes	high	PANTHER PTHR13800
+E7FKV8	Oryzias latipes (Japanese rice fish) (Japanese killifish)	02	02	TRP	yes	high	PANTHER PTHR46730
+E9PTA2	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR13800
+F6RG56	Callithrix jacchus (White-tufted-ear marmoset) (Simia Jacchus)	02	02	TRP	yes	high	PANTHER PTHR12127
+H2LRU7	Oryzias latipes (Japanese rice fish) (Japanese killifish)	02	02	TRP	yes	high	PANTHER PTHR10877
+J9SQF3	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+O18784	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10117
+O35119	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10117
+O35245	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+O35433	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10582
+O62826	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10117
+O62852	Oryctolagus cuniculus (Rabbit)	02	02	TRP	yes	high	PANTHER PTHR10117
+O75762	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR47143
+O94543	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	TRP	yes	high	PANTHER PTHR31145
+O94759	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+P19334	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR10117
+P34586	Caenorhabditis elegans	02	02	TRP	yes	high	PANTHER PTHR10117
+P48994	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR10117
+P48995	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+P69744	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+P79100	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q09917	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	TRP	yes	high	PANTHER PTHR31145
+Q12324	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	TRP	yes	high	PANTHER PTHR35859
+Q13507	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q13563	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q26627	Strongylocentrotus purpuratus (Purple sea urchin)	02	02	TRP	yes	high	PANTHER PTHR46730
+Q2EG98	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q2TV84	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q2WEA5	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q4GZT3	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q5A2J7	Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast)	02	02	TRP	yes	high	PANTHER PTHR35859
+Q60HE8	Macaca fascicularis (Crab-eating macaque) (Cynomolgus monkey)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q61056	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q61143	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q697L1	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q6IVV8	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q6R5A3	Cavia porcellus (Guinea pig)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q6RI86	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR47143
+Q6RX08	Oryctolagus cuniculus (Rabbit)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q704Y3	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q7TN37	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q7TN88	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q7Z020	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR47143
+Q7Z2W7	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q7Z442	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q7Z443	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q7Z4N2	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q8BLA8	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR47143
+Q8CIR4	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q8IZK6	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q8K424	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q8K595	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q8NER1	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q8NET8	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q8R455	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q8R4D5	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q8R4F0	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q8R526	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR46730
+Q8TD43	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q8TDD5	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q8TDX9	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR46730
+Q91WD2	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q91YD4	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q923J1	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q925B3	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q96QT4	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q99J21	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q9BX84	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q9EPK8	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9ERZ8	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9ESQ5	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q9GZU1	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR12127
+Q9H1D0	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9HBA0	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9HCF6	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q9HCX4	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9JIP0	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9JLG4	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q9JMI9	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9MYV9	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9MYW0	Bos taurus (Bovine)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9NQA5	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9NTG1	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q9NZM6	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q9NZQ8	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR13800
+Q9P0L9	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10877
+Q9QUQ5	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9QX01	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9QX29	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9QZC1	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9R186	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9R244	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9R283	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9TUN9	Oryctolagus cuniculus (Rabbit)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9U1S7	Caenorhabditis elegans	02	02	TRP	yes	high	PANTHER PTHR10877
+Q9UBN4	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9UL62	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9VJJ7	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9W0T5	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR47143
+Q9W0Y6	Drosophila melanogaster (Fruit fly)	02	02	TRP	yes	high	PANTHER PTHR47143
+Q9WTR1	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9WUD2	Rattus norvegicus (Rat)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9WVC5	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9XSM3	Oryctolagus cuniculus (Rabbit)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9Y210	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10117
+Q9Y5S1	Homo sapiens (Human)	02	02	TRP	yes	high	PANTHER PTHR10582
+Q9Z0T6	Mus musculus (Mouse)	02	02	TRP	yes	high	PANTHER PTHR10877
+S5UH55	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	TRP	yes	high	PANTHER PTHR13800
+A0JMD4	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	TPC	yes	high	PANTHER PTHR46768
+Q5QM84	Oryza sativa subsp. japonica (Rice)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q6S5H8	Hordeum vulgare (Barley)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q6YLX9	Triticum aestivum (Wheat)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q75VR0	Nicotiana tabacum (Common tobacco)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q75VR1	Nicotiana tabacum (Common tobacco)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q8BWC0	Mus musculus (Mouse)	02	02	TPC	yes	high	PANTHER PTHR46768
+Q8NHX9	Homo sapiens (Human)	02	02	TPC	yes	high	PANTHER PTHR46768
+Q94KI8	Arabidopsis thaliana (Mouse-ear cress)	02	02	TPC	yes	high	PANTHER PTHR46988
+Q9EQJ0	Mus musculus (Mouse)	02	02	TPC	yes	high	PANTHER PTHR46474
+Q9ULQ1	Homo sapiens (Human)	02	02	TPC	yes	high	PANTHER PTHR46474
+Q9WTN5	Rattus norvegicus (Rat)	02	02	TPC	yes	high	PANTHER PTHR46474
+A0A8I5ZN27	Rattus norvegicus (Rat)	02	02	CNGC	yes	high	PANTHER PTHR45638
+E1AZ71	Mus musculus (Mouse)	02	02	CNGC	yes	high	PANTHER PTHR45638
+G7IBJ4	Medicago truncatula (Barrel medic) (Medicago tribuloides)	02	02	CNGC	yes	high	PANTHER PTHR45651
+G7JND3	Medicago truncatula (Barrel medic) (Medicago tribuloides)	02	02	CNGC	yes	high	PANTHER PTHR45651
+O65718	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+O82226	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+P29973	Homo sapiens (Human)	02	02	CNGC	yes	high	PANTHER PTHR45638
+P29974	Mus musculus (Mouse)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q00194	Bos taurus (Bovine)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q00195	Rattus norvegicus (Rat)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q03041	Bos taurus (Bovine)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q14028	Homo sapiens (Human)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q16280	Homo sapiens (Human)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q28181	Bos taurus (Bovine)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q28279	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q28718	Oryctolagus cuniculus (Rabbit)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q29441	Bos taurus (Bovine)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q3UW12	Mus musculus (Mouse)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q62398	Mus musculus (Mouse)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q62927	Rattus norvegicus (Rat)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q64359	Rattus norvegicus (Rat)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q8IV77	Homo sapiens (Human)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q8MJD7	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	CNGC	yes	high	PANTHER PTHR45638
+Q8RWS9	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+Q9LDR2	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+Q9LEQ3	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+Q9M0A4	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+Q9SL29	Arabidopsis thaliana (Mouse-ear cress)	02	02	CNGC	yes	high	PANTHER PTHR45651
+O04660	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+O81078	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+O81776	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q8LGN0	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q9C5V5	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q9LFN5	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q9LFN8	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q9SHV1	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+Q9SHV2	Arabidopsis thaliana (Mouse-ear cress)	02	02	GLR	yes	high	PANTHER PTHR34836
+G5EF60	Caenorhabditis elegans	02	02	SOCE	yes	high	PANTHER PTHR15136
+P70302	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR15136
+P83093	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR15136
+P83094	Drosophila melanogaster (Fruit fly)	02	02	SOCE	yes	high	PANTHER PTHR15136
+P84903	Rattus norvegicus (Rat)	02	02	SOCE	yes	high	PANTHER PTHR15136
+Q09232	Caenorhabditis elegans	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q13586	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR15136
+Q3UF25	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR31735
+Q58CP9	Bos taurus (Bovine)	02	02	SOCE	yes	high	PANTHER PTHR15136
+Q5EAU0	Xenopus laevis (African clawed frog)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q5M848	Rattus norvegicus (Rat)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q5ZL05	Gallus gallus (Chicken)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q5ZLW2	Gallus gallus (Chicken)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q616J1	Caenorhabditis briggsae	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q6AXR8	Rattus norvegicus (Rat)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q6NZI6	Xenopus laevis (African clawed frog)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q6P8G8	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q6TLE6	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q7TSW6	Rattus norvegicus (Rat)	02	02	SOCE	yes	high	PANTHER PTHR31735
+Q86TL2	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR31735
+Q8BH10	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q8BWG9	Mus musculus (Mouse)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q96D31	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q96SN7	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q9BRQ5	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR31501
+Q9P246	Homo sapiens (Human)	02	02	SOCE	yes	high	PANTHER PTHR15136
+Q9U6B8	Drosophila melanogaster (Fruit fly)	02	02	SOCE	yes	high	PANTHER PTHR31501
+A0A8I3PI99	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+C5HGF3	Sus scrofa (Pig)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+P11881	Mus musculus (Mouse)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+P21817	Homo sapiens (Human)	02	02	IP3R-RyR	yes	high	PANTHER PTHR46399
+P29993	Drosophila melanogaster (Fruit fly)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+P29994	Rattus norvegicus (Rat)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+P29995	Rattus norvegicus (Rat)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+P70227	Mus musculus (Mouse)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q14571	Homo sapiens (Human)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q14573	Homo sapiens (Human)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q14643	Homo sapiens (Human)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q19714	Caenorhabditis elegans	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q3T0N3	Bos taurus (Bovine)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q54TU8	Dictyostelium discoideum (Social amoeba)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q5I0H4	Rattus norvegicus (Rat)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q5R9B0	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q63269	Rattus norvegicus (Rat)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q6DGW9	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q8WN95	Bos taurus (Bovine)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q8WN96	Bos taurus (Bovine)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q8WSR4	Patiria pectinifera (Starfish) (Asterina pectinifera)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q921L3	Mus musculus (Mouse)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q9TU34	Bos taurus (Bovine)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+Q9UM00	Homo sapiens (Human)	02	02	IP3R-RyR	yes	high	PANTHER PTHR20917
+Q9Y0A1	Caenorhabditis elegans	02	02	IP3R-RyR	yes	high	PANTHER PTHR13715
+Q9Z329	Mus musculus (Mouse)	02	02	IP3R-RyR	yes	high	PANTHER PTHR45816
+A2ASA8	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10656
+A4FV75	Bos taurus (Bovine)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+A6ZIQ8	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+E9Q9K5	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR14106
+O42123	Xenopus laevis (African clawed frog)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+P18203	Bos taurus (Bovine)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+P26883	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+P68107	Bos taurus (Bovine)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+P82179	Canis lupus familiaris (Dog) (Canis familiaris)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR14106
+P97534	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+Q0VC58	Bos taurus (Bovine)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q12797	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12366
+Q13061	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR14106
+Q28FA9	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q3KQE5	Xenopus laevis (African clawed frog)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q3TMP8	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q5ZK43	Gallus gallus (Chicken)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q62658	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+Q66H52	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10656
+Q68FV1	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q6GN30	Xenopus laevis (African clawed frog)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q6P2T0	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q6P8F8	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q7TQ48	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR43681
+Q7ZVP8	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q7ZY07	Xenopus laevis (African clawed frog)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q86TD4	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR43681
+Q8BSY0	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12366
+Q8CGZ0	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	low	PANTHER PTHR12323
+Q8IWX8	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	low	PANTHER PTHR12323
+Q8WXH2	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR23085
+Q96JJ6	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR23085
+Q9BR39	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR23085
+Q9DAV9	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q9H6F2	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q9HDC5	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR23085
+Q9NVV0	Homo sapiens (Human)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR12454
+Q9QX75	Rattus norvegicus (Rat)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR14106
+Q9Z2I2	Mus musculus (Mouse)	02	02	ER-Ca-reg	yes	medium	PANTHER PTHR10516
+F4JIE8	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+O25578	Helicobacter pylori (strain ATCC 700392 / 26695) (Campylobacter pylori)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+O31539	Bacillus subtilis (strain 168)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+O74888	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+O84826	Chlamydia trachomatis serovar D (strain ATCC VR-885 / DSM 19411 / UW-3/Cx)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+O88407	Rattus norvegicus (Rat)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P0AAC4	Escherichia coli (strain K12)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P0AAC6	Escherichia coli (strain K12)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P44477	Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P48558	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P55061	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P55062	Rattus norvegicus (Rat)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+P63702	Neisseria meningitidis serogroup B (strain ATCC BAA-335 / MC58)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q03268	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q0V882	Bos taurus (Bovine)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q11080	Caenorhabditis elegans	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q1LZ71	Bos taurus (Bovine)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q32L53	Bos taurus (Bovine)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q54K40	Dictyostelium discoideum (Social amoeba)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q5XIA8	Rattus norvegicus (Rat)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q66RM2	Sus scrofa (Pig)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q6P6R0	Rattus norvegicus (Rat)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q7Z429	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q8BJZ3	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q8K097	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q91VC9	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q94A20	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q969X1	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9BWQ8	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9D2C7	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9DA39	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9ESF4	Mus musculus (Mouse)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9H3K2	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9HC24	Homo sapiens (Human)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9KSA1	Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9LD45	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9M1V9	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9MBD8	Oryza sativa subsp. japonica (Rice)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9RVX8	Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / CCUG 27074 / LMG 4051 / NBRC 15346 / NCIMB 9279 / VKM B-1422 / R1)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9SA63	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9VSH3	Drosophila melanogaster (Fruit fly)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+Q9ZQX7	Arabidopsis thaliana (Mouse-ear cress)	02	02	TMBIM	yes	medium	PANTHER PTHR23291
+A0A0E0RX65	Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+A0A8I6A2H6	Rattus norvegicus (Rat)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+A1CWT6	Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181) (Neosartorya fischeri)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+A2VEI2	Drosophila melanogaster (Fruit fly)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+A4IG32	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+A8WQT4	Caenorhabditis briggsae	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+B1H2N3	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+B3DHU2	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	Mito-Ca	yes	high	PANTHER PTHR21706
+D2HZB0	Ailuropoda melanoleuca (Giant panda)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+D6WIX5	Tribolium castaneum (Red flour beetle)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+E9DVV4	Metarhizium acridum (strain CQMa 102)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+F4I111	Arabidopsis thaliana (Mouse-ear cress)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+O64823	Arabidopsis thaliana (Mouse-ear cress)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+O95202	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+P91927	Drosophila melanogaster (Fruit fly)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q08BI9	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q0IIL1	Bos taurus (Bovine)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q0P4J6	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	Mito-Ca	yes	high	PANTHER PTHR14360
+Q0VA06	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q0VCA3	Bos taurus (Bovine)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q0VCH8	Bos taurus (Bovine)	02	02	Mito-Ca	yes	high	PANTHER PTHR21706
+Q1LY46	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q21121	Caenorhabditis elegans	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q28DA8	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q2M2S2	Bos taurus (Bovine)	02	02	Mito-Ca	yes	high	PANTHER PTHR33904
+Q2VYF4	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q3UMR5	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q4R518	Macaca fascicularis (Crab-eating macaque) (Cynomolgus monkey)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q4VAE3	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR21706
+Q54LT0	Dictyostelium discoideum (Social amoeba)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q5PQQ5	Rattus norvegicus (Rat)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q5XIN6	Rattus norvegicus (Rat)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q5ZK33	Gallus gallus (Chicken)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q6P6Q9	Rattus norvegicus (Rat)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q6PI78	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR21706
+Q7S4I4	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q7TNU7	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+Q810S1	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q86XE3	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q8CD10	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q8IQ70	Drosophila melanogaster (Fruit fly)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q8IYU8	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q8NE86	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q8VCX5	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q8VYR0	Arabidopsis thaliana (Mouse-ear cress)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q95PZ2	Caenorhabditis elegans	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q96AQ8	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR14360
+Q99P63	Rattus norvegicus (Rat)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q9BPX6	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q9CTY5	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q9CXD6	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR14360
+Q9DB10	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR33904
+Q9H4I9	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR33904
+Q9LVR5	Arabidopsis thaliana (Mouse-ear cress)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q9NWR8	Homo sapiens (Human)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+Q9SZ45	Arabidopsis thaliana (Mouse-ear cress)	02	02	Mito-Ca	yes	high	PANTHER PTHR12294
+Q9Z2I0	Mus musculus (Mouse)	02	02	Mito-Ca	yes	high	PANTHER PTHR14009
+W2SDE2	Cyphellophora europaea (strain CBS 101466) (Phialophora europaea)	02	02	Mito-Ca	yes	high	PANTHER PTHR13462
+A0A1U8QQY7	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	02	02	MS-CaCh	yes	high	PANTHER PTHR31323
+A0A1U8QVI3	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	02	02	MS-CaCh	yes	high	PANTHER PTHR31323
+B5TYT3	Arabidopsis thaliana (Mouse-ear cress)	02	02	MS-CaCh	yes	high	PANTHER PTHR13018
+B6SJQ0	Zea mays (Maize)	02	02	MS-CaCh	yes	high	PANTHER PTHR46604
+E7FFT2	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+F1QFU0	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+F1QZE9	Danio rerio (Zebrafish) (Brachydanio rerio)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+J9VIL4	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	02	02	MS-CaCh	yes	high	PANTHER PTHR39142
+O14050	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR31323
+O43022	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR13018
+O74839	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR31323
+P41821	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR39142
+Q09766	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR13018
+Q10063	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	02	02	MS-CaCh	yes	high	PANTHER PTHR39142
+Q3EBY6	Arabidopsis thaliana (Mouse-ear cress)	02	02	MS-CaCh	yes	high	PANTHER PTHR46604
+Q8L7E9	Arabidopsis thaliana (Mouse-ear cress)	02	02	MS-CaCh	yes	high	PANTHER PTHR46604
+Q8R4P4	Mus musculus (Mouse)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+Q8R4P5	Mus musculus (Mouse)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+Q8TDI7	Homo sapiens (Human)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+Q8TDI8	Homo sapiens (Human)	02	02	MS-CaCh	yes	high	PANTHER PTHR23302
+B3NDM7	Drosophila erecta (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4GRI8	Drosophila persimilis (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4HIJ8	Drosophila sechellia (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4J043	Drosophila grimshawi (Hawaiian fruit fly) (Idiomyia grimshawi)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4L0H1	Drosophila mojavensis (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4LIH0	Drosophila virilis (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4MXW6	Drosophila willistoni (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4PD01	Drosophila yakuba (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+B4QLP9	Drosophila simulans (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+C5I9W9	Arabidopsis thaliana (Mouse-ear cress)	02	02	CaT-other	yes	medium	PANTHER PTHR34115
+D3Z291	Mus musculus (Mouse)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+P60570	Rattus norvegicus (Rat)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+P60572	Rattus norvegicus (Rat)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+Q06200	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	02	02	CaT-other	yes	medium	PANTHER PTHR28019
+Q18593	Caenorhabditis elegans	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q2HJ63	Bos taurus (Bovine)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q47910	Myroides odoratus (Flavobacterium odoratum)	02	02	CaT-other	yes	low	UniProt function: ATP-driven calcium transport; not a P-type ATPase
+Q59UQ7	Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast)	02	02	CaT-other	yes	medium	PANTHER PTHR18640
+Q5REE3	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+Q5RJQ8	Rattus norvegicus (Rat)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q8CEG0	Mus musculus (Mouse)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+Q8IU99	Homo sapiens (Human)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q8VEC4	Mus musculus (Mouse)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q95T12	Drosophila melanogaster (Fruit fly)	02	02	CaT-other	yes	medium	PANTHER PTHR13314
+Q96QZ0	Homo sapiens (Human)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+Q96RD7	Homo sapiens (Human)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+Q9HA72	Homo sapiens (Human)	02	02	CaT-other	yes	medium	PANTHER PTHR32261
+Q9JIP4	Mus musculus (Mouse)	02	02	CaT-other	yes	low	PANTHER PTHR15759
+B0BNK9	Rattus norvegicus (Rat)	02	02	CaBP	yes	medium	PANTHER PTHR46311
+P04354	Gallus gallus (Chicken)	02	02	CaBP	yes	medium	PANTHER PTHR19972
+P13693	Homo sapiens (Human)	02	02	CaBP	yes	medium	PANTHER PTHR11991
+P17882	Trypanosoma brucei brucei	02	02	CaBP	yes	medium	PANTHER PTHR23064
+P62166	Homo sapiens (Human)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+P62167	Gallus gallus (Chicken)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+P62168	Rattus norvegicus (Rat)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+Q26677	Trypanosoma brucei brucei	02	02	CaBP	yes	medium	PANTHER PTHR23064
+Q26678	Trypanosoma brucei brucei	02	02	CaBP	yes	medium	PANTHER PTHR34524
+Q26680	Trypanosoma brucei brucei	02	02	CaBP	yes	medium	PANTHER PTHR34524
+Q2V8Y7	Bos taurus (Bovine)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+Q3UP38	Mus musculus (Mouse)	02	02	CaBP	yes	medium	PANTHER PTHR47977
+Q5RC90	Pongo abelii (Sumatran orangutan) (Pongo pygmaeus abelii)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+Q6P069	Mus musculus (Mouse)	02	02	CaBP	yes	medium	PANTHER PTHR46735
+Q80ZJ8	Mus musculus (Mouse)	02	02	CaBP	yes	medium	PANTHER PTHR46311
+Q8BNY6	Mus musculus (Mouse)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+Q8N4Y2	Homo sapiens (Human)	02	02	CaBP	yes	medium	PANTHER PTHR46311
+Q91614	Xenopus laevis (African clawed frog)	02	02	CaBP	yes	medium	PANTHER PTHR23055
+Q9BSW2	Homo sapiens (Human)	02	02	CaBP	yes	medium	PANTHER PTHR47977
+A2SW69	Ovis aries (Sheep)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P04272	Bos taurus (Bovine)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P08133	Homo sapiens (Human)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P14668	Rattus norvegicus (Rat)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P14824	Mus musculus (Mouse)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P14950	Columba livia (Rock dove)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P17153	Gallus gallus (Chicken)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P17785	Gallus gallus (Chicken)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P46193	Bos taurus (Bovine)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P48036	Mus musculus (Mouse)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P48037	Rattus norvegicus (Rat)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P51901	Gallus gallus (Chicken)	02	02	Annexin	yes	high	PANTHER PTHR10502
+P79134	Bos taurus (Bovine)	02	02	Annexin	yes	high	PANTHER PTHR10502
+Q2Q1M6	Cervus elaphus (Red deer)	02	02	Annexin	yes	high	PANTHER PTHR10502
+Q92040	Columba livia (Rock dove)	02	02	Annexin	yes	high	PANTHER PTHR10502
+Q9SYT0	Arabidopsis thaliana (Mouse-ear cress)	02	02	Annexin	yes	high	PANTHER PTHR10502
+X5DCM8	Tisochrysis lutea	03	03	CSAP	no	medium	UniProt name
+A0A0K0PUP2	Mytilus galloprovincialis (Mediterranean mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PGR9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	low	UniProt name (perlucin)
+A0A210PJC0	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PJF7	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PJI2	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PJI3	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PLH9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PRZ0	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PS00	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PV06	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PV09	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210PVZ9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q2B4	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q3W2	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q4E5	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q794	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q7A1	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210Q9H9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QJ78	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QLN1	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QLN8	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QP19	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QR40	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QR62	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QRN9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QWD8	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QWU5	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QWY9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210QZ21	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R2Y2	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R346	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R405	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R4S9	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R4X0	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A210R587	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	CTL	no	medium	Pfam PF00059
+A0A2C9JX43	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A2C9L7S4	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8AJP0	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8B5W4	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8BN76	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8CV73	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8CZN3	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8E189	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8EDC6	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A6J8EE63	Mytilus coruscus (Sea mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A7E6F263	Octopus sinensis (East Asian common octopus)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8A6L2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8A6L3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8A7H6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8A9K8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AB24	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AB29	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ACD6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ACQ4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ADU8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ADX0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AFH5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AFS8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	low	UniProt name (perlucin)
+A0A8B8AG54	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	low	UniProt name (perlucin)
+A0A8B8AGM6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AGW4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AHY1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AI18	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AJ35	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AJP1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8APH0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8APV7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8APY7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AQ90	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AQV3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AR62	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ARV2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ARZ9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ASE3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ASE8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ASQ5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ASZ9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ATK1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8ATM4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AU53	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AU72	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AU80	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AU88	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AUI0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AVL4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AVX9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AWE8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AWI6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AWW3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AX49	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AX73	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AX78	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AXP0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AYA8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AYG4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AZE2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AZF6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AZG4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8AZJ3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B1V9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B3N3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B413	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B476	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B4L9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8B9G2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BA43	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BA49	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BB95	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BBD1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BBG6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BC06	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BEF8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BEG3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BEW3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BG37	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BHG0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BHV3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BI36	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BI46	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	low	UniProt name (perlucin)
+A0A8B8BID5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BNB5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BNC1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BNF8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BP04	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BP16	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BPU7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BQ82	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BSV8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BU37	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BU87	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BVD8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BVQ7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BWU3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BWX2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BX58	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BX59	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BXX5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BY40	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BYQ5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8BYW6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C096	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C0D3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C0D4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C139	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C140	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C307	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C3M6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C3R3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C4Y0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C4Y4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C533	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C560	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C5G1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C5K6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C5Q7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C5S2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C6K9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C6V6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8C747	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CA72	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CAF4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CB69	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CK11	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CKB6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CKD6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CP83	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CPA2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8CPC6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8D4B2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8D6J9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8D7Z2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DI83	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DKN3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DKN9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DLU1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DLV2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DMC8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DP20	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DQB1	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DRF7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DRQ9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DRY5	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DSA7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DTG3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DV99	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DXE6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8DZI8	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8E5Z0	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8E6H2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8E6U3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8E715	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8E8J3	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EA13	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EBP7	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EBW4	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EEQ6	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EI37	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EIC9	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EUA2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EUE2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EVP2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8EX45	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8B8F0D2	Crassostrea virginica (Eastern oyster)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3PX62	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3QQ98	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3QR81	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3QU98	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3QXP9	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3RQ10	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3RRI4	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3S828	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3T613	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3UW36	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3UZP8	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3V503	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3V7L8	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A8S3VR05	Mytilus edulis (Blue mussel)	03	03	CTL	no	medium	Pfam PF00059
+A0A9U8EJ69	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9U8EPH8	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YBL5	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YC15	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YCD0	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YDB1	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YDL8	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YQQ8	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W2YR56	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W3B7T5	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W3BPT7	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W3BQ70	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0A9W3BQ78	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8BPR7	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8BR36	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8BR93	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAD8BSS2	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C1D9	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C204	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C3L0	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C6P5	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C6P7	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAD8C6Z6	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C7P3	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8C7S1	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAD8EY12	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8F9J2	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FJR5	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FKC3	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FKC8	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FL61	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FLI6	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	medium	Pfam PF00059
+A0AAD8FN36	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAV3XVH4	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV3ZQ85	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4AKY8	Plakobranchus ocellatus	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAV4BAI9	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4BUK3	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4CHN0	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4CSY6	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4DVZ6	Plakobranchus ocellatus	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4FF04	Elysia marginata	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4FHT3	Elysia marginata	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4FIG6	Elysia marginata	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4GEU6	Elysia marginata	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4IKF5	Elysia marginata	03	03	CTL	no	low	UniProt name (perlucin)
+A0AAV4J3Z4	Elysia marginata	03	03	CTL	no	medium	Pfam PF00059
+A0AAV4J986	Elysia marginata	03	03	CTL	no	low	UniProt name (perlucin)
+A0ABM0JQ29	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM0JQ33	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM0JWI9	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM0K8Z7	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM0ZZD2	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM1A1B4	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM1A1B5	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM1A1B6	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+A0ABM1AA91	Aplysia californica (California sea hare)	03	03	CTL	no	medium	Pfam PF00059
+B6RAY8	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAY9	Haliotis discus discus (disc abalone)	03	03	CTL	no	low	UniProt name (perlucin)
+B6RAZ0	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAZ1	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAZ2	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAZ3	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAZ4	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+B6RAZ5	Haliotis discus discus (disc abalone)	03	03	CTL	no	medium	Pfam PF00059
+C8CBM7	Ruditapes philippinarum (Japanese carpet shell) (Venerupis philippinarum)	03	03	CTL	no	medium	Pfam PF00059
+C8CBM8	Ruditapes philippinarum (Japanese carpet shell) (Venerupis philippinarum)	03	03	CTL	no	medium	Pfam PF00059
+C8CBN6	Ruditapes philippinarum (Japanese carpet shell) (Venerupis philippinarum)	03	03	CTL	no	medium	Pfam PF00059
+D3YC28	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	medium	Pfam PF00059
+F8J3C9	Haliotis laevigata (Smooth Australian abalone)	03	03	CTL	no	medium	Pfam PF00059
+F8J3D0	Haliotis laevigata (Smooth Australian abalone)	03	03	CTL	no	medium	Pfam PF00059
+F8J3D1	Haliotis laevigata (Smooth Australian abalone)	03	03	CTL	no	medium	Pfam PF00059
+F8J3D2	Haliotis laevigata (Smooth Australian abalone)	03	03	CTL	no	medium	Pfam PF00059
+G5CT91	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	medium	Pfam PF00059
+G5CT92	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	low	UniProt name (perlucin)
+G5CT93	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	medium	Pfam PF00059
+G5CT94	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	medium	Pfam PF00059
+G5CT95	Haliotis diversicolor (Abalone) (Sulculus diversicolor)	03	03	CTL	no	medium	Pfam PF00059
+M9QW24	Sinohyriopsis cumingii (Triangle sail mussel) (Hyriopsis cumingii)	03	03	CTL	no	medium	Pfam PF00059
+P82596	Haliotis laevigata (Smooth Australian abalone)	03	03	CTL	no	high	Pfam PF00059
+P86854	Mytilus galloprovincialis (Mediterranean mussel)	03	03	CTL	no	high	Pfam PF00059
+B3EWZ5	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	MAM	no	high	Pfam PF00629
+B3EWZ6	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	MAM	no	high	Pfam PF00629
+A0A1V0CMG9	Acropora digitifera (Staghorn coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A1Y0B8I1	Galaxea astreata	03	03	Galaxin	yes	high	Pfam PF24748
+A0A2B4RR82	Stylophora pistillata (Smooth cauliflower coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A2B4RVZ4	Stylophora pistillata (Smooth cauliflower coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A2B4S4I5	Stylophora pistillata (Smooth cauliflower coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6U9K8	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6U9Q3	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6UA89	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6UIT8	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6UJ08	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6UJ81	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6UJP1	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6ULD1	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A3M6ULK2	Pocillopora damicornis (Cauliflower coral) (Millepora damicornis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6P8H1B7	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6P8H3Z4	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6P8I9S1	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6P8J5B9	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6S7FVC3	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6S7FZV7	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6S7G711	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6S7H0S0	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A6S7J9J3	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7D9DMA0	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7D9EHN8	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7D9ETV9	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7D9HKL1	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7D9HN16	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5U2H1	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5UL28	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5ULF1	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5UR06	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5V2D4	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5V4F5	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5VAL6	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5WJC5	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5WQB0	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5WQU1	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5WYR6	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5WZE3	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5X056	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5XBR5	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5XIY4	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A7M5XJN3	Clytia hemisphaerica	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913WSV3	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913X8S1	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913Y8H2	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913Y8H7	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YD94	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YK16	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YKV6	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YL39	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YMN3	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A913YSE3	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9YE02	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9YPC0	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9ZFK7	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9ZFT9	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9ZJ62	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9W9ZVC0	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9X0CCE7	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0A9X0CDT0	Desmophyllum pertusum	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAD9QJ44	Acropora cervicornis (Staghorn coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAD9UXL7	Acropora cervicornis (Staghorn coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAD9UXM2	Acropora cervicornis (Staghorn coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAD9V5P4	Acropora cervicornis (Staghorn coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9VN16	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9VWP1	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WD01	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WD05	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WH42	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WKK6	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WKN2	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WKQ9	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WKR9	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WKT3	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0AAU9WWC1	Pocillopora meandrina	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABM4C3Z3	Hydra vulgaris (Hydra) (Hydra attenuata)	03	03	Galaxin	yes	low	UniProt name
+A0ABM4C3Z6	Hydra vulgaris (Hydra) (Hydra attenuata)	03	03	Galaxin	yes	low	UniProt name
+A0ABM4CP72	Hydra vulgaris (Hydra) (Hydra attenuata)	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8L9C2	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8L9P1	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LC74	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LDS6	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LDY3	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LLX2	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LMA7	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8LNR8	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8MIQ7	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8MYV7	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8NRV4	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8Q253	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8Q608	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8Q6B5	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8Q9B0	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QCD1	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QCE1	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QDW6	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QH26	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QH81	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QW04	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8QZV8	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8RN97	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8S1H8	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8SIL2	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8SIZ7	Porites evermanni	03	03	Galaxin	yes	high	Pfam PF24748
+A0ABN8SKF9	Porites lobata	03	03	Galaxin	yes	high	Pfam PF24748
+A7RIU8	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A7S453	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A7S932	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A7SA02	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A7SBU2	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A7SES0	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A8C9K2	Montipora capitata (Rice coral)	03	03	Galaxin	yes	high	Pfam PF24748
+A8DV00	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+A8DV20	Nematostella vectensis (Starlet sea anemone)	03	03	Galaxin	yes	high	Pfam PF24748
+B8UU51	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	Galaxin	yes	high	Pfam PF24748
+D9IQ16	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	Galaxin	yes	high	Pfam PF24748
+D9IQ17	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	Galaxin	yes	high	Pfam PF24748
+D9IQ18	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	Galaxin	yes	high	Pfam PF24748
+Q8I6S1	Galaxea fascicularis (Galaxy coral) (Madrepora fascicularis)	03	03	Galaxin	yes	high	Pfam PF24748
+A0A1V0CMH6	Acropora digitifera (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0A1V0CMH8	Acropora digitifera (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0A1V0CMH9	Acropora digitifera (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0A6P8IFK8	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SAARP	yes	high	Pfam PF29351
+A0A6P8IFT0	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SAARP	yes	high	Pfam PF29351
+A0A9X0A3J2	Desmophyllum pertusum	03	03	SAARP	yes	high	Pfam PF29351
+A0AAD9PSU9	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0AAD9QAU4	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	medium	UniProt name
+A0AAD9QTK3	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0AAD9QTK5	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0AAD9QY91	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0AAD9USG1	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	medium	87% identical to acidic protein B8UU74 over 63 residues (BLASTP)
+A0AAD9VCR0	Acropora cervicornis (Staghorn coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0ABN8L9Y4	Porites evermanni	03	03	SAARP	yes	high	Pfam PF29351
+A0ABN8LLH3	Porites evermanni	03	03	SAARP	yes	high	Pfam PF29351
+A0ABN8P7J4	Porites lobata	03	03	SAARP	yes	high	Pfam PF29351
+A0ABN8Q7T9	Porites lobata	03	03	SAARP	yes	high	Pfam PF29351
+A0ABN8Q8L0	Porites evermanni	03	03	SAARP	yes	high	Pfam PF29351
+B3EWY6	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SAARP	yes	high	Pfam PF29351
+B3EWY7	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SAARP	yes	high	Pfam PF29351
+B3EWY8	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SAARP	yes	high	Pfam PF29351
+B7W112	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SAARP	yes	high	UniProt name
+B8UU74	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SAARP	yes	high	Pfam PF29351
+M1RYM2	Stylophora pistillata (Smooth cauliflower coral)	03	03	SAARP	yes	high	Pfam PF29351
+M1SN56	Stylophora pistillata (Smooth cauliflower coral)	03	03	SAARP	yes	high	Pfam PF29351
+A0A6P8H1T9	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8H5T0	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8H8S3	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0A6P8HAA5	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8HE47	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8HMY6	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0A6P8HPW1	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8HS72	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8HT98	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8HZH6	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF28829
+A0A6P8I2Q4	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF28829
+A0A6P8I3T4	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6P8I9G9	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF28829
+A0A6P8IAP6	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name; Pfam PF28829
+A0A6P8IS24	Actinia tenebrosa (Australian red waratah sea anemone)	03	03	SOMP	yes	low	UniProt name
+A0A6S7GVF0	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	SOMP	yes	low	UniProt name
+A0A6S7IMB5	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	SOMP	yes	low	UniProt name
+A0A6S7JKQ5	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008
+A0A7D9EX25	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	03	03	SOMP	yes	low	UniProt name
+A0AAD9PPK0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF07645
+A0AAD9PVV4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9PW22	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9PWJ9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9PWN0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9Q109	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9Q122	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9Q130	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9Q1U4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9Q534	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QAP5	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QBT3	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008;PF07645
+A0AAD9QBV4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008
+A0AAD9QBW6	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF07645
+A0AAD9QBW8	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QC58	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QI86	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QIZ0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QJ32	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QJ84	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008
+A0AAD9QJR5	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QPA8	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QPI5	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QQL0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QW27	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QW98	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008
+A0AAD9QWC5	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QWC8	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QWE5	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QWK3	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QWS1	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9QWT8	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0AAD9QX37	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0AAD9R0S9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R161	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R184	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R190	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF28829
+A0AAD9R1D0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R1E9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R1V0	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9R431	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0AAD9R6G9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9USS7	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00008
+A0AAD9UWR1	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9UYZ4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9V205	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024;PF07645
+A0AAD9V209	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9V295	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF07645
+A0AAD9V4J9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0AAD9V4Q1	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF12947
+A0AAD9V4Z4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9V5N8	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9VAP4	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9VBV6	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9VC70	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name; Pfam PF00024
+A0AAD9VCS2	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9VD68	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+A0AAD9VGQ9	Acropora cervicornis (Staghorn coral)	03	03	SOMP	yes	low	UniProt name
+B3EWZ2	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+B3EX00	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+B7WFQ1	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+B8RJM0	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name; Pfam PF28829
+B8VIU6	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+B8VIX3	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+B8WI85	Acropora millepora (Staghorn coral) (Heteropora millepora)	03	03	SOMP	yes	high	UniProt name
+A0A060PY54	Peronella japonica	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A090GEM2	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+A0A090GEW3	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A090GEX1	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A090GID6	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A090GIE8	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A090GWF6	Strongylocentrotus intermedius (Sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A1L7PPT6	Paracentrotus lividus (Common sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name; Pfam PF00059
+A0A1S6EJ50	Arbacia lixula (Black urchin) (Echinus lixula)	03	03	SpiculeMP	yes	medium	UniProt name
+A0A2G8KE66	Apostichopus japonicus (Japanese spiky sea cucumber) (Stichopus japonicus)	03	03	SpiculeMP	yes	medium	UniProt name
+A0A8K1INQ6	Paracentrotus lividus (Common sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+O76450	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+P11994	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	high	UniProt name; Pfam PF07054
+P28163	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	high	UniProt name; Pfam PF00059
+Q05904	Lytechinus pictus (Painted sea urchin)	03	03	SpiculeMP	yes	high	UniProt name
+Q25116	Hemicentrotus pulcherrimus (Sea urchin) (Strongylocentrotus pulcherrimus)	03	03	SpiculeMP	yes	high	UniProt name; Pfam PF00059
+Q26264	Hemicentrotus pulcherrimus (Sea urchin) (Strongylocentrotus pulcherrimus)	03	03	SpiculeMP	yes	high	UniProt name; Pfam PF07054
+Q26646	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	high	UniProt name; Pfam PF00059
+Q86N88	Paracentrotus lividus (Common sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+Q8MUL0	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+Q8MUL1	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+Q9NLD5	Strongylocentrotus purpuratus (Purple sea urchin)	03	03	SpiculeMP	yes	medium	UniProt name
+A0A068CMR3	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+A0A210R430	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	Shematrin	yes	medium	UniProt name
+A0A7E6FT10	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A7E6FT12	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A7E6FT88	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A7E6FTC5	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A7E6FV39	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A7E6FV40	Octopus sinensis (East Asian common octopus)	03	03	Shematrin	yes	low	UniProt name
+A0A8B8A995	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8B8DRM6	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8B8DXC2	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8B8E188	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8B8E6D1	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8B8E953	Crassostrea virginica (Eastern oyster)	03	03	Shematrin	yes	medium	UniProt name
+A0A8S3RV39	Mytilus edulis (Blue mussel)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMB2	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMH9	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMI9	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMJ7	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMJ8	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMK2	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMK3	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMK7	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8HMY7	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8K2W9	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8L651	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A8W8NWK3	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shematrin	yes	medium	UniProt name
+A0A9W2YS44	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	Shematrin	yes	low	UniProt name
+A0A9W3ALW1	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	Shematrin	yes	low	UniProt name
+A0AAD8AP17	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	Shematrin	yes	low	UniProt name
+A0AAD8B300	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	Shematrin	yes	low	UniProt name
+A0ABM0K526	Aplysia californica (California sea hare)	03	03	Shematrin	yes	medium	UniProt name
+B1Q4V4	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+B1Q4V5	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+B1Q4V6	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+B5KFD0	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	Shematrin	yes	medium	UniProt name
+B5KFD1	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	Shematrin	yes	medium	UniProt name
+B6CHA5	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+B6CHA8	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+B6CHA9	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+H2A0K8	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	Shematrin	yes	high	UniProt name
+H2A0K9	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	Shematrin	yes	high	UniProt name
+M1QL12	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+M1R9M4	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+M1RFL2	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+M1RFL7	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+M1RM39	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+M1RUY8	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	medium	UniProt name
+P86949	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	high	UniProt name
+P86950	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	high	UniProt name
+P86951	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	Shematrin	yes	high	UniProt name
+Q1MW90	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW91	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW92	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW93	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW94	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW95	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q1MW96	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	UniProt name
+Q7YWA5	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	Shematrin	yes	medium	100% identical to shematrin-2beta A0A068CMR3 over 72 residues (BLASTP)
+U5Y0K9	Azumapecten farreri (Farrer's scallop) (Chlamys farreri)	03	03	Shematrin	yes	medium	UniProt name
+A0A210PT05	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	Shell-NTD	yes	medium	41% identical to A0A6J8BC64 (PF29058) over 391 residues (BLASTP)
+A0A210Q887	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A3L5TVD4	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A433SPS8	Elysia chlorotica (Eastern emerald elysia) (Sea slug)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A6J8BC64	Mytilus coruscus (Sea mussel)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A6J8CAN4	Mytilus coruscus (Sea mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A6J8EFN0	Mytilus coruscus (Sea mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A7E6F0H4	Octopus sinensis (East Asian common octopus)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A812CEW3	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812CXZ5	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812D1J6	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812D1K7	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812D2A2	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812D392	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812D4C8	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812DDU3	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812E5C8	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812E6E2	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A812EAI1	Acanthosepion pharaonis (Pharaoh cuttlefish) (Sepia pharaonis)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8B6C5R7	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8B6C656	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8B6C6P4	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8B6C8R0	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8B6HRM4	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8S3PP95	Mytilus edulis (Blue mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8S3SSI9	Mytilus edulis (Blue mussel)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A8S3T0K1	Mytilus edulis (Blue mussel)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A8S3U8V5	Mytilus edulis (Blue mussel)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A8W8KHL6	Magallana gigas (Pacific oyster) (Crassostrea gigas)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0A9D4NBQ5	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AA36B5A3	Octopus vulgaris (Common octopus)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AA36FLT1	Octopus vulgaris (Common octopus)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAE0SYH9	Potamilus streckersoni	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAE0TJU9	Potamilus streckersoni	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAE0VK45	Potamilus streckersoni	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAE0VQS6	Potamilus streckersoni	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAE1DLP9	Elysia crispata (lettuce slug)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0AAV4F334	Elysia marginata	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ABD3V578	Sinanodonta woodiana (Chinese pond mussel) (Anodonta woodiana)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ABY7FJZ7	Mya arenaria (Soft-shell clam)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ACF7JMZ9	Mactra antiquata	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ACF8QX89	Solemya velum (Atlantic awningclam)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ACF8RFD6	Solemya velum (Atlantic awningclam)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+A0ACF8RS56	Solemya velum (Atlantic awningclam)	03	03	Shell-NTD	yes	medium	Pfam PF29058
+P86860	Mytilus californianus (California mussel)	03	03	Shell-NTD	yes	high	Pfam PF29058
+A0A0E3XA28	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A0E3XAN0	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ47	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ51	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ52	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ55	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ56	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ58	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A3G2LJ71	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A4Y1NZH7	Sinohyriopsis cumingii (Triangle sail mussel) (Hyriopsis cumingii)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A7R7DZB4	Atrina pectinata (Comb pen shell) (Pinna pectinata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A7S9IUM8	Pinctada mazatlanica (Pearl oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A894JMD3	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8B6GLX8	Mytilus galloprovincialis (Mediterranean mussel)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8B8C484	Crassostrea virginica (Eastern oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8B8C593	Crassostrea virginica (Eastern oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8B8C9B0	Crassostrea virginica (Eastern oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8S3QUU6	Mytilus edulis (Blue mussel)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A8S3YTA9	Candidula unifasciata	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D3YZG4	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4FC75	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4LI79	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4MVJ9	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4NCN2	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4R6Z0	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0A9D4S5B0	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE0SF47	Potamilus streckersoni	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE0VWB0	Potamilus streckersoni	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE0XZL9	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE0ZKC6	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1A291	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1B887	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1CPR4	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1CR46	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1D4U8	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAE1EDK8	Elysia crispata (lettuce slug)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAN8KFC8	Patella caerulea (Rayed Mediterranean limpet)	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV3XZB1	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV3Y234	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4ABJ4	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4BCQ8	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4BQN7	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4BR13	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4BW38	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4BXL5	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4CAR5	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4CQH7	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4CT92	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4DNZ5	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0AAV4E0P0	Plakobranchus ocellatus	03	03	ShellMP-other	yes	medium	UniProt name
+A0ABD3T4F8	Sinanodonta woodiana (Chinese pond mussel) (Anodonta woodiana)	03	03	ShellMP-other	yes	medium	UniProt name
+G9MBW9	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+G9MBX0	Isognomon perna	03	03	ShellMP-other	yes	medium	UniProt name
+G9MBX1	Pteria penguin (Winged pearl oyster) (Magnavicula penguin)	03	03	ShellMP-other	yes	medium	UniProt name
+H2A0K7	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	ShellMP-other	yes	high	UniProt name
+H2A0M6	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	ShellMP-other	yes	high	UniProt name
+K9L8N3	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	ShellMP-other	yes	medium	UniProt name
+L0N045	Margaritifera margaritifera (Freshwater pearl mussel)	03	03	ShellMP-other	yes	medium	UniProt name
+O97048	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	high	UniProt name
+P86702	Nautilus macromphalus (Bellybutton nautilus)	03	03	ShellMP-other	yes	high	UniProt name
+P86948	Pinctada maxima (Silver-lipped pearl oyster) (White-lipped pearl oyster)	03	03	ShellMP-other	yes	high	UniProt name
+Q3YL61	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q45TJ8	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q45TJ9	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q45TK0	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q45TK1	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q5Y827	Atrina rigida (Stiff penshell) (Pinna rigida)	03	03	ShellMP-other	yes	medium	UniProt name
+Q6BC34	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	ShellMP-other	yes	medium	UniProt name
+Q6F4C6	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	high	UniProt name
+Q76K52	Pinctada fucata (Akoya pearl oyster) (Pinctada imbricata fucata)	03	03	ShellMP-other	yes	medium	UniProt name
+Q9BP37	Haliotis rufescens (California red abalone)	03	03	ShellMP-other	yes	medium	UniProt name
+Q9BP38	Haliotis rufescens (California red abalone)	03	03	ShellMP-other	yes	medium	UniProt name
+W8CIE1	Pteria sterna	03	03	ShellMP-other	yes	medium	UniProt name
+A0A2H4H0L4	Haliotis laevigata (Smooth Australian abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A2H4H0L9	Haliotis laevigata (Smooth Australian abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A2H4H0M2	Haliotis asinina (Donkey's ear abalone) (Ass's ear abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A2H4H0M3	Haliotis varia (Variable abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A2H4H0M5	Haliotis rubra (blacklip abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A2H4H0M7	Haliotis ovina	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A650A878	Haliotis discus hannai (Japanese abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0S725	Haliotis asinina (Donkey's ear abalone) (Ass's ear abalone)	03	03	Lustrin	yes	low	UniProt name
+F6KD05	Haliotis tuberculata (Green ormer) (Tuberculate abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095
+J7QAX0	Patella vulgata (Common limpet)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095
+O44341	Haliotis rufescens (California red abalone)	03	03	Lustrin	yes	high	UniProt name; Pfam PF00095;PF14625
+A0A210Q769	Mizuhopecten yessoensis (Japanese scallop) (Patinopecten yessoensis)	03	03	Perlustrin	yes	low	UniProt name
+A0A8B8B3K6	Crassostrea virginica (Eastern oyster)	03	03	Perlustrin	yes	high	UniProt name; Pfam PF00219
+A0A8U0AS63	Patelloida mimula	03	03	Perlustrin	yes	low	UniProt name
+B3A0Q9	Lottia gigantea (Giant owl limpet)	03	03	Perlustrin	yes	high	UniProt name
+B6RAY7	Haliotis discus discus (disc abalone)	03	03	Perlustrin	yes	high	UniProt name; Pfam PF00219
+J7QU88	Patella vulgata (Common limpet)	03	03	Perlustrin	yes	high	UniProt name; Pfam PF00219
+P82595	Haliotis laevigata (Smooth Australian abalone)	03	03	Perlustrin	yes	high	UniProt name; Pfam PF00219
+A0A0K0PUN9	Mytilus galloprovincialis (Mediterranean mussel)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+A0A9U8EDR6	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+A0A9U8EP50	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+A0A9W2ZLG5	Biomphalaria glabrata (Bloodfluke planorb) (Freshwater snail)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+A0AAD8EZR1	Biomphalaria pfeifferi (Bloodfluke planorb) (Freshwater snail)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+J7QAX2	Patella vulgata (Common limpet)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+J7QJU2	Patella vulgata (Common limpet)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+J7QXI7	Patella vulgata (Common limpet)	03	03	Nacrein-noCA	yes	low	UniProt name; no carbonic anhydrase domain found
+P02818	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+P05186	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+P08493	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+P09486	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+P10451	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+P21815	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q13316	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q99217	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q9NP70	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q9NQ76	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q9NRM1	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+Q9NZW4	Homo sapiens (Human)	03	03	BoneTooth	yes	high	UniProt name
+O35303	Rattus norvegicus (Rat)	02	05	Dynamin	no	medium	PANTHER PTHR11566
+P58281	Mus musculus (Mouse)	02	05	Dynamin	no	medium	PANTHER PTHR11566
+Q2TA68	Rattus norvegicus (Rat)	02	05	Dynamin	no	medium	PANTHER PTHR11566
+Q8K1M6	Mus musculus (Mouse)	02	05	Dynamin	no	medium	PANTHER PTHR11566
+Q12981	Homo sapiens (Human)	02	05	Q-SNARE	no	high	PANTHER PTHR12825
+Q6QD59	Mus musculus (Mouse)	02	05	Q-SNARE	no	high	PANTHER PTHR12825
+Q8VHI8	Rattus norvegicus (Rat)	02	05	Q-SNARE	no	high	PANTHER PTHR12825
+A2AP18	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+A3KGF7	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+G5EBH0	Caenorhabditis elegans	02	06	PI-PLC	no	high	PANTHER PTHR10336
+G5EFI8	Caenorhabditis elegans	02	06	PI-PLC	no	high	PANTHER PTHR10336
+O13433	Candida albicans (Yeast)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+O75038	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+O89040	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P08487	Bos taurus (Bovine)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P10686	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P10687	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P10894	Bos taurus (Bovine)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P13217	Drosophila melanogaster (Fruit fly)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P16885	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P19174	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P24135	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P25455	Drosophila melanogaster (Fruit fly)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P51432	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q00722	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q01970	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q02158	Dictyostelium discoideum (Social amoeba)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q07722	Bos taurus (Bovine)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q15111	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q15147	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q22070	Caenorhabditis elegans	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q39032	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q39033	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q3USB7	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q4KWH5	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q4KWH8	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q56W08	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q5FX52	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q62077	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q62688	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q6NMA7	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q8CIH5	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q8GV43	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q8K394	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q8K4D7	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q8K4S1	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q944C1	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q944C2	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q99JE6	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q99P84	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9LY51	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9NQ66	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9P212	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9QW07	Rattus norvegicus (Rat)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9STZ3	Arabidopsis thaliana (Mouse-ear cress)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9UPR0	Homo sapiens (Human)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+Q9Z1B3	Mus musculus (Mouse)	02	06	PI-PLC	no	high	PANTHER PTHR10336
+P08413	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P11275	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P11730	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P11798	Mus musculus (Mouse)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P15791	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P28652	Mus musculus (Mouse)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+P63328	Mus musculus (Mouse)	02	06	CaM-sig	yes	high	PANTHER PTHR45673
+P63329	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	high	PANTHER PTHR45673
+P68403	Rattus norvegicus (Rat)	02	06	CaM-sig	yes	medium	PANTHER PTHR24351; name: protein kinase C
+P68404	Mus musculus (Mouse)	02	06	CaM-sig	yes	medium	PANTHER PTHR24351; name: protein kinase C
+Q6PHZ2	Mus musculus (Mouse)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+Q923T9	Mus musculus (Mouse)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
+Q9UQM7	Homo sapiens (Human)	02	06	CaM-sig	yes	high	PANTHER PTHR24347
