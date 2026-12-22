@@ -84,3 +84,33 @@ Subcategory review (added 2026-11-09):
 - Reviewed and left unchanged: all of category 06; slc4, cax, nckx, ncx, v_atpase, hv1 (single protein), mam, sel1, acidic_matrix_and_gpa, coccolith_scale_associated_proteins, gh3, n_glycan_processing, protein N-/O-glycosylation GTs, sulfatase, sulfotransferase, clathrin, copi_coat, copii_sar1_gtpase, rab_gap, rab_gdi_rep, rab_gtpase, actin_cytoskeleton_linked, p4_atpase_lipid_flippase.
 - Pipeline order is now: ... finalize_assignments.py -> merge_subcategories.py -> review_subcategories.py -> refresh_workbooks.py. Pre-review copies: go_annotation/prereview_snapshot/.
 - GO_annotation_and_subcategory_report.docx predates this review and still describes the 46-subcategory scheme.
+
+Final protein sets (added 2026-12-21):
+- Two sets were built from the reviewed files. Use these for analysis; the six category files above are their input and still contain duplicates, off-target proteins and the pre-merge subcategory names.
+  - Haptophyte set: 1,641 proteins, 67 subcategories (01 = 122, 02 = 152, 03 = 472, 04 = 242, 05 = 524, 06 = 129).
+  - Comparison set from other species: 1,552 proteins, 35 subcategories (01 = 402, 02 = 779, 03 = 301, 04 = 0, 05 = 7, 06 = 63). 29 subcategories are shared with the haptophyte set.
+- All assignments are predictions from sequence and annotation. Membership does not show a role in calcification.
+
+Haptophyte set files:
+- calcification_proteins_categories.tsv and calcification_proteins_final.fasta: the 1,641 proteins, in the same order.
+- removed_duplicates.tsv: 422 E. huxleyi CCMP1516 entries removed because an identical sequence from the same strain was kept. 11 of the kept entries were later removed as off-target.
+- haptophyte_candidates.tsv: 364 haptophyte proteins with a strong or possible evidence level. The 39 strong E. huxleyi ones are already in the set; the other 325 are for review only.
+
+How the haptophyte set was made:
+- Started from the 2,051 proteins in biomineralization_proteins_selections.updated.xlsx (same rows as the category files). The review changed 27 assignments.
+- Removed 422 duplicates, then 27 off-target proteins (heavy-metal ATPases, TMEM94-like ATPases, plastid dynamins, thylakoid-lumen-like pentapeptide proteins, unverified bicarbonate transporter-like proteins and one unverified syntaxin-binding-like protein), leaving 1,602.
+- Added 39 E. huxleyi proteins from a second UniProt search by Pfam and PANTHER markers for families the first search missed: iota carbonic anhydrase, calcium channels, GDT1, TMBIM and others. They have an evidence level, not an assignment_confidence.
+
+Comparison set files:
+- new.csv and new.fasta: the 2,722 source proteins. The list was labeled 01, 02 or 03 only, so the empty category 04 and small 05 and 06 counts reflect how it was collected, not biology.
+- new_removed_duplicates.tsv (15) and new_removed_offtarget.tsv (611): removed proteins; the second gives a reason for each.
+- new_proteins_categories.tsv, new_proteins_evidence.tsv and new_proteins_dedup.fasta: the 2,096 proteins left, in 52 subcategories.
+- new_proteins_filtered_categories.tsv, new_proteins_filtered_evidence.tsv and new_proteins_filtered.fasta: the 1,552 proteins of the final comparison set. 16 subcategories (544 proteins) of little use for studying haptophytes were left out, mostly animal shell, skeleton and bone matrix families.
+
+Subcategory merges in the final sets:
+- cdpk_calcium_dependent_kinase + ca_calmodulin_kinase_and_phosphatase -> ca_dependent_kinase_and_phosphatase (CaK-PP).
+- protein_n_glycosylation_gt + n_glycan_processing -> protein_n_glycosylation (N-glyc).
+- na_ca_exchangers -> other_ca_transport_protein (CaT-other).
+- Applied to calcification_proteins_categories.tsv, haptophyte_candidates.tsv and the new_proteins_filtered_* tables. The 2,096-protein files and the six category files keep the earlier names.
+
+Not in the repository: the go_annotation/ folder (excluded by .gitignore) and the scripts used to build the final sets.
