@@ -59,3 +59,28 @@ Subcategory merges (added 2026-09-25):
 - Examples: mam_domain_peptidase / mam_domain_actin_associated / mam_tir_signaling -> mam_domain_adhesion; coat_and_exocytosis_factors;snare_rab_and_ap2 and snare_rab_and_ap2 -> ap_adaptor_complex_other; coat_and_exocytosis_factors -> copi_coat; rab_gdi + rab_geranylgeranyltransferase -> rab_gdi_rep; v_atpase_subunit + v_atpase_assembly_factor -> v_atpase; myosin_motor + filamin_actin_crosslinker -> actin_cytoskeleton_linked.
 - Also corrected: 2 SUEL-type lectins moved from l_type_lectin_cargo_receptor to lectin_domain_adhesion (name-rule bug, fixed in classify_subcategories.py).
 - Pipeline order: ... finalize_assignments.py -> merge_subcategories.py -> refresh_workbooks.py (re-running finalize resets labels, so re-run merge afterwards).
+
+Subcategory review (added 2026-11-09):
+- go_annotation/review_subcategories.py combined subcategories that held the same protein family under two labels and split subcategories that mixed unrelated families: 46 -> 65 subcategories, 905 proteins relabeled, 15 moved between categories, none removed (total stays 2,051 + 19 excluded). The six categories are unchanged.
+- Evidence: InterPro family entries first; for P-type ATPases, adaptor (AP) complexes and dynamins, BLASTP of the whole set against 84 Swiss-Prot reference proteins (go_annotation/review_blast/); protein name only when both are missing or ambiguous. Per-protein log with evidence and reason: go_annotation/review_log.tsv (also the review_log sheets of both workbooks). The assignment_basis column keeps the earlier basis and adds "review: ... (was <old label>)".
+- Current counts: 01 = 140, 02 = 169, 03 = 638, 04 = 320, 05 = 628, 06 = 156.
+- Combined:
+  - 04 glucan_degrading_glycosidase + the GH5 members of glycoside_hydrolase_other -> gh5_glycoside_hydrolase (76). Both were GH5 proteins separated only by which generic GO term they carried. glycoside_hydrolase_other (10) now holds GH2, GH30, GH78, GH79, Asl1-like and arabinofuranosidase.
+  - 04 glycosyltransferase_polysaccharide_candidate + glycosyltransferases_and_sulfotransferases -> re-split by CAZy family: gt2_family_glycosyltransferase (132), gt8_family_glycosyltransferase (11), glycosyltransferase_other_family (8). The two old labels held the same GT2/GT8 proteins and differed only in whether a generic GO term was present (that difference is already in assignment_confidence).
+  - 02 p_type_ca_atpase + na_k_atpase + p_type_atpase_unclassified and 05 ap2_adaptor_complex + ap_adaptor_complex_other were pooled and re-partitioned (see splits).
+- Split:
+  - 01 carbonic_anhydrase -> alpha (37), beta (39), gamma (10), delta (2): four unrelated enzyme families.
+  - 01 slc4_bicarbonate_anion_exchanger (48) -> 4 name-only proteins set aside as bicarbonate_transporter_like_unverified (no SLC4 InterPro entry and no BLASTP similarity to any SLC4 protein in the set; they had been merged in on name alone).
+  - 02 P-type ATPases -> p2a_serca_type_ca_atpase (20), p2b_pmca_type_ca_atpase (8), p3a_h_atpase_like (5), na_k_atpase (1), p1b_heavy_metal_atpase (8), tmem94_p_type_like (4), p_type_atpase_unclassified (14). Only 1 of the 7 former na_k_atpase proteins is closest to Na+/K+-ATPase; the Na+/K+ GO term came from a broad PANTHER family.
+  - 02 na_ca_exchangers (14 unresolved) -> ccx_cation_ca_exchanger (11, IPR051359), 2 to nckx_slc24_exchanger, 1 left unresolved.
+  - 03 lectin_domain_adhesion -> c_type_lectin_domain_adhesion (107) and other_lectin_domain_adhesion (24: ricin B, jacalin, SUEL, bulb).
+  - 03 fibronectin_domain_adhesion -> fibronectin_type_iii_domain_adhesion (101) and fibronectin_type_ii_domain_adhesion (11).
+  - 03 pentapeptide_repeat_matrix_candidates (269) -> 11 set aside as pentapeptide_repeat_thylakoid_lumen_like (IPR044213).
+  - 05 adaptor complexes -> ap1_adaptor_complex (16), ap2_adaptor_complex (29), ap4_adaptor_complex (31), ap1_ap2_beta_adaptin (16, the beta subunit shared by AP-1 and AP-2), ap_adaptor_complex_other (9). 20 AP-2 subunits had been sitting in the "other" group.
+  - 05 dynamin (41) -> ehd_dynamin_like_atpase (10) and plastid_dynamin_arc5_fzl (7) split off.
+  - 05 snare -> q_snare_t_snare (117) and r_snare_v_snare (38). The 21 "Vesicle transport v-SNARE N-terminal domain" proteins are Vti1-type Qb-SNAREs and are in the Q group.
+- Moved between categories: 10 l_type_lectin_cargo_receptor 03 -> 05 (ER-Golgi cargo receptors); 3 GH78 alpha-L-rhamnosidases and 1 GH3 fragment 03 -> 04; 1 P4-ATPase fragment 02 -> 05.
+- Off-target candidates kept in place but labeled (all low confidence), for a decision on exclusion: p1b_heavy_metal_atpase (8), tmem94_p_type_like (4), plastid_dynamin_arc5_fzl (7), pentapeptide_repeat_thylakoid_lumen_like (11), bicarbonate_transporter_like_unverified (4).
+- Reviewed and left unchanged: all of category 06; slc4, cax, nckx, ncx, v_atpase, hv1 (single protein), mam, sel1, acidic_matrix_and_gpa, coccolith_scale_associated_proteins, gh3, n_glycan_processing, protein N-/O-glycosylation GTs, sulfatase, sulfotransferase, clathrin, copi_coat, copii_sar1_gtpase, rab_gap, rab_gdi_rep, rab_gtpase, actin_cytoskeleton_linked, p4_atpase_lipid_flippase.
+- Pipeline order is now: ... finalize_assignments.py -> merge_subcategories.py -> review_subcategories.py -> refresh_workbooks.py. Pre-review copies: go_annotation/prereview_snapshot/.
+- GO_annotation_and_subcategory_report.docx predates this review and still describes the 46-subcategory scheme.
