@@ -113,4 +113,5 @@ Subcategory merges in the final sets:
 - na_ca_exchangers -> other_ca_transport_protein (CaT-other).
 - Applied to calcification_proteins_categories.tsv, haptophyte_candidates.tsv and the new_proteins_filtered_* tables. The 2,096-protein files and the six category files keep the earlier names.
 
-Not in the repository: the go_annotation/ folder (excluded by .gitignore) and the scripts used to build the final sets.
+Scripts: scripts/ holds the scripts used to build the final sets; scripts/README.md gives the order and the setup.
+Not in the repository: the go_annotation/ folder (excluded by .gitignore), which some of the scripts need.
